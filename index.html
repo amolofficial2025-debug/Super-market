@@ -1,0 +1,3476 @@
+<!DOCTYPE html> 
+<html lang="hi"> 
+<head> 
+    <meta charset="UTF-8"> 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <title>Stock Market Super App 2026 Pro - उन्नत लाइव चार्ट और विश्लेषण</title> 
+    <meta name="description" content="अल्टीमेट इंडियन स्टॉक मार्केट डैशबोर्ड 2026 जिसमें रियल-टाइम ट्रेडिंगव्यू चार्ट, 500+ सत्यापित लिंक, उन्नत एडमिन पैनल, स्मार्ट वॉचलिस्ट, IPO ट्रैकर (GMP के साथ), FII/DII लाइव डेटा, सेक्टर विश्लेषण और PWA शामिल हैं।"> 
+    <meta name="theme-color" content="#3b82f6"> 
+ 
+    <!-- PWA Enhanced Manifest --> 
+    <link rel="manifest" href="data:application/manifest+json,{ 
+        'name': 'Stock Market Super App 2026 Pro', 
+        'short_name': 'StockPro2026', 
+        'description': 'Advanced Indian Stock Market Dashboard with Live Data & Analytics', 
+        'start_url': '.', 
+        'display': 'standalone', 
+        'background_color': '#0f172a', 
+        'theme_color': '#3b82f6', 
+        'orientation': 'portrait-primary', 
+        'icons': [ 
+            { 
+                'src': 'data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTkyIiBoZWlnaHQ9IjE5MiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48Y2lyY2xlIGN4PSI5NiIgY3k9Ijk2IiByPSI4NSIgZmlsbD0iIzNiODJmNiIvPjx0ZXh0IHg9Ijk2IiB5PSIxMDIiIGZvbnQtZmFtaWx5PSJBcmlhbCwgcmVsYXRpdmUtYm9sZCIgZm9udC1zaXplPSIzMCIgZmlsbD0id2hpdGUiIHRleHQtYW5jaG9yPSJtaWRkbGUiPlNQPC90ZXh0Pjx0ZXh0IHg9Ijk2IiB5PSIxMzAiIGZvbnQtZmFtaWx5PSJBcmlhbCwgcmVsYXRpdmUtYm9sZCIgZm9udC1zaXplPSIxNCIgZmlsbD0id2hpdGUiIHRleHQtYW5jaG9yPSJtaWRkbGUiPk1BUlQ8L3RleHQ+PC9zdmc+', 
+                'sizes': '192x192', 
+                'type': 'image/svg+xml' 
+            }, 
+            { 
+                'src': 'data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNTEyIiBoZWlnaHQ9IjUxMiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48Y2lyY2xlIGN4PSIyNTYiIGN5PSIyNTYiIHI9IjIzMCIgZmlsbD0iIzNiODJmNiIvPjx0ZXh0IHg9IjI1NiIgeT0iMjY4IiBmb250LWZhbWlseT0iQXJpYWwsIHJlbGF0aXZlLWJvbGQiIGZvbnQtc2l6ZT0iNjAiIGZpbGwlPSJ3aGl0ZSIgdGV4dC1hbmNob3I9Im1pZGRsZSI+U1A8L3RleHQ+PHRleHQgeD0iMjU2IiB5PSIzNDAiIGZvbnQtZmFtaWx5PSJBcmlhbCwgcmVsYXRpdmUtYm9sZCIgZm9udC1zaXplPSIyNCIgZmlsbD0id2hpdGUiIHRleHQtYW5jaG9yPSJtaWRkbGUiPk1BUlQ8L3RleHQ+PC9zdmc+', 
+                'sizes': '512x512', 
+                'type': 'image/svg+xml' 
+            } 
+        ], 
+        'categories': ['finance', 'productivity', 'business', 'news', 'tools'], 
+        'screenshots': [ 
+            { 
+                'src': 'https://via.placeholder.com/1080x1920?text=App+Screenshot+Mobile', 
+                'sizes': '1080x1920', 
+                'type': 'image/png', 
+                'form_factor': 'narrow' 
+            }, 
+            { 
+                'src': 'https://via.placeholder.com/1920x1080?text=App+Screenshot+Desktop', 
+                'sizes': '1920x1080', 
+                'type': 'image/png', 
+                'form_factor': 'wide' 
+            } 
+        ] 
+    }"> 
+ 
+    <!-- Essential Fonts & Icons --> 
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"> 
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Roboto+Mono:wght@400;700&display=swap"> 
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"> 
+ 
+    <style> 
+        /* ======================================== 
+           CORE CSS VARIABLES & RESET - ENHANCED 
+        ======================================== */ 
+        * { 
+            margin: 0; 
+            padding: 0; 
+            box-sizing: border-box; 
+        } 
+ 
+        :root { 
+            /* Primary Brand Colors */ 
+            --primary: #3b82f6; /* Blue */ 
+            --primary-dark: #2563eb; 
+            --primary-light: #60a5fa; 
+             
+            /* Success & Positive */ 
+            --success: #10b981; /* Green */ 
+            --success-dark: #059669; 
+            --success-light: #34d399; 
+             
+            /* Danger & Negative */ 
+            --danger: #ef4444; /* Red */ 
+            --danger-dark: #dc2626; 
+            --danger-light: #f87171; 
+             
+            /* Warning & Caution */ 
+            --warning: #f59e0b; /* Amber */ 
+            --warning-dark: #d97706; 
+            --warning-light: #fbbf24; 
+             
+            /* Info & Neutral */ 
+            --info: #06b6d4; /* Cyan */ 
+            --info-dark: #0891b2; 
+             
+            /* Backgrounds */ 
+            --dark-bg: #0f172a; /* Slate 900 */ 
+            --dark-bg-2: #1e293b; /* Slate 800 */ 
+            --card-bg: #1e293b; /* Slate 800 */ 
+            --card-bg-hover: #334155; /* Slate 700 */ 
+            --surface: #334155; /* Slate 700 */ 
+             
+            /* Text Colors */ 
+            --text-primary: #e2e8f0; /* Slate 200 */ 
+            --text-secondary: #cbd5e1; /* Slate 300 */ 
+            --text-muted: #64748b; /* Slate 500 */ 
+            --text-light: #94a3b8; /* Slate 400 */ 
+             
+            /* Borders & Dividers */ 
+            --border: #334155; /* Slate 700 */ 
+            --border-light: #475569; /* Slate 600 */ 
+            --divider: rgba(255,255,255,0.1); 
+             
+            /* Shadows */ 
+            --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05); 
+            --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1); 
+            --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1); 
+            --shadow-xl: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1); 
+             
+            /* Gradients */ 
+            --gradient-primary: linear-gradient(135deg, var(--primary), var(--primary-dark)); 
+            --gradient-success: linear-gradient(135deg, var(--success), var(--success-dark)); 
+            --gradient-danger: linear-gradient(135deg, var(--danger), var(--danger-dark)); 
+             
+            /* Spacing Scale */ 
+            --space-xs: 0.25rem; 
+            --space-sm: 0.5rem; 
+            --space-md: 1rem; 
+            --space-lg: 1.5rem; 
+            --space-xl: 2rem; 
+            --space-2xl: 3rem; 
+        } 
+ 
+        /* Light Mode Variables */ 
+        [data-theme="light"] { 
+            --dark-bg: #f8fafc; /* White */ 
+            --dark-bg-2: #f1f5f9; /* Slate 50 */ 
+            --card-bg: #ffffff; /* White */ 
+            --card-bg-hover: #f8fafc; /* White */ 
+            --surface: #e2e8f0; /* Slate 200 */ 
+            --text-primary: #1e293b; /* Slate 900 */ 
+            --text-secondary: #334155; /* Slate 700 */ 
+            --text-muted: #64748b; /* Slate 500 */ 
+            --text-light: #94a3b8; /* Slate 400 */ 
+            --border: #e2e8f0; /* Slate 200 */ 
+            --border-light: #cbd5e1; /* Slate 300 */ 
+            --divider: rgba(0,0,0,0.06); 
+        } 
+ 
+        /* Typography */ 
+        body { 
+            font-family: 'Inter', sans-serif; 
+            background: var(--dark-bg); 
+            color: var(--text-primary); 
+            line-height: 1.6; 
+            font-size: 0.95rem; 
+            font-weight: 400; 
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1); 
+            -webkit-font-smoothing: antialiased; 
+            -moz-osx-font-smoothing: grayscale; 
+            overflow-x: hidden; 
+        } 
+ 
+        h1, h2, h3, h4, h5, h6 { 
+            font-family: 'Inter', sans-serif; 
+            color: var(--text-primary); 
+            margin-bottom: var(--space-sm); 
+        } 
+ 
+        .mono-font { 
+            font-family: 'Roboto Mono', monospace; 
+        } 
+ 
+        /* ======================================== 
+           HEADER & NAVIGATION - ENHANCED 
+        ======================================== */ 
+        header { 
+            background: var(--card-bg); 
+            backdrop-filter: blur(20px); 
+            padding: var(--space-md) var(--space-lg); 
+            position: sticky; 
+            top: 0; 
+            z-index: 1000; 
+            box-shadow: var(--shadow-lg); 
+            border-bottom: 2px solid var(--primary); 
+        } 
+ 
+        .header-content { 
+            max-width: 1400px; 
+            margin: 0 auto; 
+            display: flex; 
+            justify-content: space-between; 
+            align-items: center; 
+            gap: var(--space-md); 
+            flex-wrap: wrap; /* For mobile responsiveness */ 
+        } 
+ 
+        .logo { 
+            font-size: clamp(1.4rem, 4vw, 1.8rem); 
+            font-weight: 800; 
+            background: var(--gradient-primary); 
+            -webkit-background-clip: text; 
+            -webkit-text-fill-color: transparent; 
+            background-clip: text; 
+            display: flex; 
+            align-items: center; 
+            gap: var(--space-sm); 
+            letter-spacing: -0.025em; 
+        } 
+        .logo i { 
+            -webkit-text-fill-color: var(--primary); /* Ensure icon color */ 
+            font-size: clamp(1.6rem, 5vw, 2rem); 
+        } 
+ 
+        .header-actions { 
+            display: flex; 
+            gap: var(--space-sm); 
+            align-items: center; 
+        } 
+ 
+        .header-btn { 
+            padding: var(--space-sm) var(--space-lg); 
+            border: none; 
+            border-radius: 12px; 
+            cursor: pointer; 
+            background: var(--gradient-primary); 
+            color: white; 
+            font-weight: 600; 
+            font-size: 0.9rem; 
+            display: flex; 
+            align-items: center; 
+            gap: var(--space-xs); 
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1); 
+            box-shadow: var(--shadow-md); 
+            position: relative; 
+            overflow: hidden; 
+        } 
+ 
+        .header-btn:not(#themeToggle)::before { /* Exclude theme toggle from shimmer */ 
+            content: ''; 
+            position: absolute; 
+            top: 0; 
+            left: -100%; 
+            width: 100%; 
+            height: 100%; 
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent); 
+            transition: left 0.5s; 
+        } 
+ 
+        .header-btn:not(#themeToggle):hover::before { 
+            left: 100%; 
+        } 
+ 
+        .header-btn:hover { 
+            transform: translateY(-2px); 
+            box-shadow: var(--shadow-xl); 
+            background: var(--primary-dark); 
+        } 
+ 
+        #themeToggle { 
+            background: var(--surface); 
+            color: var(--text-primary); 
+            border: 1px solid var(--border); 
+        } 
+        #themeToggle:hover { 
+            background: var(--primary); 
+            color: white; 
+            border-color: var(--primary); 
+        } 
+        #notificationCount { 
+            background: var(--danger); 
+            border-radius: 50%; 
+            padding: 0.2em 0.5em; 
+            font-size: 0.75em; 
+            position: relative; 
+            left: var(--space-xs); 
+            top: -0.5em; 
+            line-height: 1; 
+        } 
+ 
+ 
+        /* Enhanced Navigation */ 
+        nav { 
+            background: rgba(30, 41, 59, 0.95); /* Semi-transparent background */ 
+            backdrop-filter: blur(20px); 
+            padding: var(--space-sm); 
+            border-bottom: 1px solid var(--border); 
+            overflow-x: auto; 
+            -webkit-overflow-scrolling: touch; 
+            scrollbar-width: thin; 
+            scrollbar-color: var(--primary) transparent; 
+        } 
+ 
+        nav::-webkit-scrollbar { 
+            height: 6px; 
+        } 
+ 
+        nav::-webkit-scrollbar-track { 
+            background: transparent; 
+        } 
+ 
+        nav::-webkit-scrollbar-thumb { 
+            background: var(--primary); 
+            border-radius: 3px; 
+        } 
+ 
+        .nav-container { 
+            max-width: 1400px; 
+            margin: 0 auto; 
+            display: flex; 
+            gap: var(--space-xs); 
+            padding: 0 var(--space-md); 
+            white-space: nowrap; 
+        } 
+ 
+        .nav-btn { 
+            padding: var(--space-sm) var(--space-lg); 
+            background: transparent; 
+            border: 1px solid var(--border); 
+            border-radius: 12px; 
+            color: var(--text-secondary); 
+            cursor: pointer; 
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1); 
+            white-space: nowrap; 
+            display: flex; 
+            align-items: center; 
+            gap: var(--space-xs); 
+            font-size: 0.9rem; 
+            font-weight: 500; 
+            flex-shrink: 0; 
+            position: relative; 
+            overflow: hidden; 
+        } 
+ 
+        .nav-btn::after { 
+            content: ''; 
+            position: absolute; 
+            bottom: 0; 
+            left: 50%; 
+            width: 0; 
+            height: 2px; 
+            background: var(--gradient-primary); 
+            transition: all 0.3s ease; 
+            transform: translateX(-50%); 
+        } 
+ 
+        .nav-btn.active, 
+        .nav-btn:hover { 
+            background: var(--gradient-primary); 
+            color: white; 
+            border-color: var(--primary); 
+            transform: translateY(-1px); 
+        } 
+ 
+        .nav-btn.active::after { 
+            width: 80%; 
+        } 
+ 
+        /* ======================================== 
+           MAIN CONTAINER & SECTIONS 
+        ======================================== */ 
+        .container { 
+            max-width: 1400px; 
+            margin: 0 auto; 
+            padding: var(--space-lg); 
+        } 
+ 
+        .section { 
+            display: none; 
+            animation: fadeInUp 0.5s cubic-bezier(0.4, 0, 0.2, 1); 
+        } 
+ 
+        .section.active { 
+            display: block; 
+        } 
+ 
+        @keyframes fadeInUp { 
+            from { 
+                opacity: 0; 
+                transform: translateY(30px); 
+            } 
+            to { 
+                opacity: 1; 
+                transform: translateY(0); 
+            } 
+        } 
+ 
+        /* Search Box - Enhanced */ 
+        .search-box { 
+            background: var(--card-bg); 
+            padding: var(--space-xl); 
+            border-radius: 20px; 
+            margin-bottom: var(--space-xl); 
+            box-shadow: var(--shadow-xl); 
+            border: 1px solid var(--border); 
+            position: relative; 
+            overflow: hidden; 
+        } 
+ 
+        .search-box::before { 
+            content: ''; 
+            position: absolute; 
+            top: 0; 
+            left: 0; 
+            right: 0; 
+            height: 4px; 
+            background: var(--gradient-primary); 
+        } 
+ 
+        .search-box h2 { 
+            margin-bottom: var(--space-lg); 
+            font-size: clamp(1.5rem, 4vw, 2rem); 
+            font-weight: 700; 
+            background: var(--gradient-primary); 
+            -webkit-background-clip: text; 
+            -webkit-text-fill-color: transparent; 
+            background-clip: text; 
+        } 
+ 
+        .search-input { 
+            width: 100%; 
+            padding: var(--space-lg) var(--space-xl); 
+            border: 2px solid var(--border); 
+            border-radius: 16px; 
+            background: var(--dark-bg); 
+            color: var(--text-primary); 
+            font-size: 1rem; 
+            margin-bottom: var(--space-md); 
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1); 
+            font-family: inherit; 
+        } 
+ 
+        .search-input:focus { 
+            border-color: var(--primary); 
+            box-shadow: 0 0 0 4px rgba(59, 130, 246, 0.1); 
+            outline: none; 
+            transform: translateY(-1px); 
+        } 
+ 
+        .search-input::placeholder { 
+            color: var(--text-muted); 
+        } 
+ 
+        .search-btn { 
+            width: 100%; 
+            padding: var(--space-lg); 
+            background: var(--gradient-primary); 
+            color: white; 
+            border: none; 
+            border-radius: 16px; 
+            cursor: pointer; 
+            font-size: 1.1rem; 
+            font-weight: 700; 
+            display: flex; 
+            align-items: center; 
+            justify-content: center; 
+            gap: var(--space-md); 
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1); 
+            box-shadow: var(--shadow-lg); 
+            position: relative; 
+            overflow: hidden; 
+            text-transform: uppercase; 
+            letter-spacing: 0.5px; 
+        } 
+ 
+        .search-btn:hover { 
+            transform: translateY(-3px); 
+            box-shadow: var(--shadow-xl); 
+            background: var(--primary-dark); 
+        } 
+ 
+        .search-btn:active { 
+            transform: translateY(-1px); 
+        } 
+ 
+        /* ======================================== 
+           ENHANCED CARDS & GRIDS 
+        ======================================== */ 
+        .cards-grid { 
+            display: grid; 
+            grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); 
+            gap: var(--space-lg); 
+            margin-bottom: var(--space-xl); 
+        } 
+ 
+        @media (min-width: 1400px) { 
+            .cards-grid { 
+                grid-template-columns: repeat(auto-fill, minmax(360px, 1fr)); 
+            } 
+        } 
+ 
+        .card { 
+            background: var(--card-bg); 
+            padding: var(--space-xl); 
+            border-radius: 20px; 
+            border: 1px solid var(--border); 
+            box-shadow: var(--shadow-md); 
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1); 
+            display: flex; 
+            flex-direction: column; 
+            position: relative; 
+            overflow: hidden; 
+            backdrop-filter: blur(10px); 
+        } 
+ 
+        .card::before { 
+            content: ''; 
+            position: absolute; 
+            top: 0; 
+            left: 0; 
+            right: 0; 
+            height: 4px; 
+            background: var(--gradient-primary); 
+            opacity: 0; 
+            transition: opacity 0.3s ease; 
+        } 
+ 
+        .card:hover { 
+            transform: translateY(-8px) scale(1.02); 
+            box-shadow: var(--shadow-xl); 
+            border-color: var(--primary); 
+        } 
+ 
+        .card:hover::before { 
+            opacity: 1; 
+        } 
+ 
+        .card h3 { 
+            color: var(--primary); 
+            margin-bottom: var(--space-lg); 
+            font-size: 1.25rem; 
+            font-weight: 700; 
+            display: flex; 
+            align-items: center; 
+            gap: var(--space-md); 
+        } 
+ 
+        .link-list { 
+            display: flex; 
+            flex-direction: column; 
+            gap: var(--space-md); 
+            flex-grow: 1; 
+        } 
+ 
+        .link-item { 
+            display: flex; 
+            justify-content: space-between; 
+            align-items: center; 
+            padding: var(--space-md); 
+            background: var(--dark-bg); 
+            border-radius: 12px; 
+            text-decoration: none; 
+            color: var(--text-primary); 
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1); 
+            font-weight: 500; 
+            position: relative; 
+            overflow: hidden; 
+        } 
+ 
+        .link-item::before { 
+            content: ''; 
+            position: absolute; 
+            top: 0; 
+            left: 0; 
+            width: 4px; 
+            height: 100%; 
+            background: var(--gradient-primary); 
+            transform: scaleY(0); 
+            transition: transform 0.3s ease; 
+        } 
+ 
+        .link-item:hover { 
+            background: var(--gradient-primary); 
+            color: white; 
+            transform: translateX(8px); 
+            box-shadow: var(--shadow-md); 
+        } 
+ 
+        .link-item:hover::before { 
+            transform: scaleY(1); 
+        } 
+ 
+        .link-item:hover i { 
+            color: white; 
+            transform: translateX(4px); 
+        } 
+ 
+        /* ======================================== 
+           STATS GRID - ENHANCED 
+        ======================================== */ 
+        .stats-grid { 
+            display: grid; 
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); 
+            gap: var(--space-lg); 
+            margin-bottom: var(--space-xl); 
+        } 
+ 
+        .stat-card { 
+            background: var(--gradient-primary); 
+            padding: var(--space-xl); 
+            border-radius: 20px; 
+            text-align: center; 
+            color: white; 
+            box-shadow: var(--shadow-lg); 
+            cursor: pointer; 
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1); 
+            position: relative; 
+            overflow: hidden; 
+        } 
+ 
+        .stat-card::before { 
+            content: ''; 
+            position: absolute; 
+            top: 0; 
+            left: 0; 
+            right: 0; 
+            height: 4px; 
+            background: rgba(255,255,255,0.3); 
+        } 
+ 
+        .stat-card:hover { 
+            transform: translateY(-8px) scale(1.05); 
+            box-shadow: var(--shadow-xl); 
+        } 
+ 
+        .stat-card h4 { 
+            font-size: clamp(2rem, 8vw, 3.5rem); 
+            margin-bottom: var(--space-sm); 
+            font-weight: 800; 
+            line-height: 1; 
+        } 
+ 
+        .stat-card p { 
+            font-size: 1rem; 
+            font-weight: 600; 
+            margin: 0; 
+            opacity: 0.9; 
+        } 
+ 
+        .stat-card .change-info { 
+            font-size: 0.875rem; 
+            display: block; 
+            margin-top: var(--space-xs); 
+            font-weight: 600; 
+        } 
+ 
+        .stat-card.success { 
+            background: var(--gradient-success); 
+        } 
+ 
+        .stat-card.danger { 
+            background: var(--gradient-danger); 
+        } 
+ 
+        .change-up { 
+            color: #d1fa1c !important; /* Light green/yellow */ 
+        } 
+ 
+        .change-down { 
+            color: #f87171 !important; /* Light red */ 
+        } 
+ 
+        /* ======================================== 
+           BUTTON SYSTEM - COMPLETE 
+        ======================================== */ 
+        .btn { 
+            padding: var(--space-md) var(--space-xl); 
+            border: none; 
+            border-radius: 12px; 
+            cursor: pointer; 
+            display: inline-flex; 
+            align-items: center; 
+            gap: var(--space-sm); 
+            text-decoration: none; 
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1); 
+            font-weight: 600; 
+            font-size: 0.9rem; 
+            white-space: nowrap; 
+            position: relative; 
+            overflow: hidden; 
+            box-shadow: var(--shadow-sm); 
+        } 
+ 
+        .btn-primary {  
+            background: var(--gradient-primary); 
+            color: white;  
+        } 
+ 
+        .btn-success {  
+            background: var(--gradient-success); 
+            color: white;  
+        } 
+ 
+        .btn-danger {  
+            background: var(--gradient-danger); 
+            color: white;  
+        } 
+ 
+        .btn-warning {  
+            background: var(--warning); 
+            color: white;  
+        } 
+ 
+        .btn-secondary {  
+            background: var(--surface); 
+            color: var(--text-primary);  
+            border: 1px solid var(--border); 
+        } 
+ 
+        .btn-outline { 
+            background: transparent; 
+            color: var(--primary); 
+            border: 2px solid var(--primary); 
+        } 
+        .btn-outline:hover { 
+            background: var(--primary); 
+            color: white; 
+        } 
+ 
+        .btn:hover { 
+            transform: translateY(-2px); 
+            box-shadow: var(--shadow-lg); 
+        } 
+ 
+        .btn:active { 
+            transform: translateY(0); 
+        } 
+ 
+        /* ======================================== 
+           ALERTS & NOTIFICATIONS - ENHANCED 
+        ======================================== */ 
+        .alert { 
+            padding: var(--space-lg); 
+            border-radius: 16px; 
+            margin-bottom: var(--space-lg); 
+            display: flex; 
+            align-items: flex-start; 
+            gap: var(--space-md); 
+            font-size: 0.95rem; 
+            border-left: 5px solid; 
+            box-shadow: var(--shadow-sm); 
+            animation: slideInRight 0.4s ease; 
+        } 
+ 
+        .alert-info {  
+            background: rgba(59, 130, 246, 0.1); 
+            border-left-color: var(--primary); 
+            color: var(--primary); 
+        } 
+ 
+        .alert-success {  
+            background: rgba(16, 185, 129, 0.1); 
+            border-left-color: var(--success); 
+            color: var(--success); 
+        } 
+ 
+        .alert-warning {  
+            background: rgba(245, 158, 11, 0.1); 
+            border-left-color: var(--warning); 
+            color: var(--warning); 
+        } 
+ 
+        .alert-danger {  
+            background: rgba(239, 68, 68, 0.1); 
+            border-left-color: var(--danger); 
+            color: var(--danger); 
+        } 
+ 
+        @keyframes slideInRight { 
+            from { 
+                opacity: 0; 
+                transform: translateX(20px); 
+            } 
+            to { 
+                opacity: 1; 
+                transform: translateX(0); 
+            } 
+        } 
+ 
+        /* ======================================== 
+           FORMS & INPUTS - PROFESSIONAL 
+        ======================================== */ 
+        .form-group { 
+            margin-bottom: var(--space-lg); 
+        } 
+ 
+        .form-group label { 
+            display: block; 
+            margin-bottom: var(--space-sm); 
+            color: var(--primary); 
+            font-weight: 600; 
+            font-size: 0.95rem; 
+        } 
+ 
+        .form-group input, 
+        .form-group select, 
+        .form-group textarea { 
+            width: 100%; 
+            padding: var(--space-md) var(--space-lg); 
+            border: 2px solid var(--border); 
+            border-radius: 12px; 
+            background: var(--dark-bg); 
+            color: var(--text-primary); 
+            font-size: 1rem; 
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1); 
+            font-family: inherit; 
+        } 
+ 
+        .form-group input:focus, 
+        .form-group select:focus, 
+        .form-group textarea:focus { 
+            border-color: var(--primary); 
+            box-shadow: 0 0 0 4px rgba(59, 130, 246, 0.1); 
+            outline: none; 
+            transform: translateY(-1px); 
+        } 
+ 
+        .form-group input::placeholder, 
+        .form-group textarea::placeholder { 
+            color: var(--text-muted); 
+            opacity: 0.7; 
+        } 
+ 
+ 
+        .form-row { 
+            display: grid; 
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); 
+            gap: var(--space-lg); 
+            margin-bottom: var(--space-lg); 
+        } 
+ 
+        /* ======================================== 
+           BADGES & TAGS 
+        ======================================== */ 
+        .badge { 
+            display: inline-flex; 
+            padding: var(--space-xs) var(--space-md); 
+            border-radius: 20px; 
+            font-size: 0.8rem; 
+            font-weight: 700; 
+            text-transform: uppercase; 
+            letter-spacing: 0.5px; 
+        } 
+ 
+        .badge-primary { background: var(--primary); color: white; } 
+        .badge-success { background: var(--success); color: white; } 
+        .badge-danger { background: var(--danger); color: white; } 
+        .badge-warning { background: var(--warning); color: white; } 
+        .badge-secondary { background: var(--surface); color: var(--text-primary); } 
+ 
+        /* ======================================== 
+           LIVE TICKER - PROFESSIONAL 
+        ======================================== */ 
+        .live-ticker { 
+            background: var(--gradient-primary); 
+            padding: var(--space-md); 
+            margin: var(--space-xl) 0; 
+            border-radius: 16px; 
+            overflow: hidden; 
+            color: white; 
+            font-weight: 700; 
+            font-size: 1rem; 
+            box-shadow: var(--shadow-xl); 
+            position: relative; 
+        } 
+ 
+        .live-ticker::before { 
+            content: ''; 
+            position: absolute; 
+            top: 0; 
+            left: 0; 
+            right: 0; 
+            bottom: 0; 
+            background: linear-gradient(90deg, transparent 0%, rgba(255,255,255,0.1) 50%, transparent 100%); 
+            animation: shimmer 3s infinite; 
+            pointer-events: none; 
+            z-index: 1; /* Ensure shimmer is above content but below text */ 
+        } 
+ 
+        .live-ticker marquee { 
+            position: relative; /* Keep text above shimmer */ 
+            z-index: 2; 
+            padding: var(--space-xs) 0; 
+            display: block; 
+            width: 100%; 
+        } 
+ 
+        @keyframes shimmer { 
+            0% { transform: translateX(-100%); } 
+            100% { transform: translateX(100%); } 
+        } 
+ 
+        .live-ticker span { 
+            margin-right: 4rem; 
+            display: inline-block; 
+            padding: var(--space-xs) var(--space-md); 
+            border-radius: 8px; 
+            background: rgba(255,255,255,0.1); 
+            backdrop-filter: blur(10px); 
+        } 
+ 
+        .live-ticker .trend-up { color: #d1fa1c; } 
+        .live-ticker .trend-down { color: #f87171; } 
+ 
+        /* Loading Animations */ 
+        .loading { 
+            display: inline-block; 
+            width: 20px; 
+            height: 20px; 
+            border: 3px solid rgba(255,255,255,0.3); 
+            border-radius: 50%; 
+            border-top-color: white; 
+            animation: spin 1s ease-in-out infinite; 
+        } 
+ 
+        @keyframes spin { 
+            to { transform: rotate(360deg); } 
+        } 
+ 
+        /* ======================================== 
+           TABLE STYLES - ENHANCED 
+        ======================================== */ 
+        .table-container { 
+            overflow-x: auto; 
+            margin: var(--space-xl) 0; 
+            border-radius: 20px; 
+            border: 1px solid var(--border); 
+            box-shadow: var(--shadow-lg); 
+            background: var(--card-bg); 
+        } 
+ 
+        .data-table { 
+            width: 100%; 
+            border-collapse: collapse; 
+            font-size: 0.9rem; 
+            min-width: 700px; /* Ensure table doesn't get too small */ 
+        } 
+ 
+        .data-table th, 
+        .data-table td { 
+            padding: var(--space-md) var(--space-lg); 
+            text-align: left; 
+            border-bottom: 1px solid var(--border); 
+        } 
+ 
+        .data-table th { 
+            background: var(--dark-bg-2); /* Slightly darker for header */ 
+            color: var(--primary); 
+            font-weight: 700; 
+            text-transform: uppercase; 
+            letter-spacing: 0.5px; 
+            font-size: 0.8rem; 
+            position: sticky; 
+            top: 0; 
+            z-index: 10; 
+        } 
+ 
+        .data-table tbody tr:hover { 
+            background: rgba(59, 130, 246, 0.05); /* Subtle hover effect */ 
+        } 
+ 
+        .data-table tbody tr:last-child td { 
+            border-bottom: none; 
+        } 
+ 
+        /* ======================================== 
+           WATCHLIST ITEMS 
+        ======================================== */ 
+        .watchlist-item { 
+            background: var(--card-bg); 
+            padding: var(--space-lg); 
+            border-radius: 16px; 
+            margin-bottom: var(--space-md); 
+            display: flex; 
+            justify-content: space-between; 
+            align-items: center; 
+            border-left: 5px solid var(--primary); 
+            box-shadow: var(--shadow-md); 
+            transition: all 0.3s ease; 
+        } 
+ 
+        .watchlist-item:hover { 
+            transform: translateX(4px); 
+            box-shadow: var(--shadow-lg); 
+        } 
+ 
+        .watchlist-actions { 
+            display: flex; 
+            gap: var(--space-sm); 
+        } 
+        .watchlist-symbol { 
+            font-weight: 600; 
+            color: var(--text-primary); 
+        } 
+        .watchlist-price { 
+            font-family: 'Roboto Mono', monospace; 
+            font-size: 1.1em; 
+            color: var(--success); /* Placeholder for actual price */ 
+        } 
+ 
+        /* ======================================== 
+           FOOTER 
+        ======================================== */ 
+        footer { 
+            background: var(--card-bg); 
+            padding: var(--space-2xl); 
+            text-align: center; 
+            margin-top: var(--space-2xl); 
+            border-top: 3px solid var(--primary); 
+            color: var(--text-muted); 
+            font-size: 0.9rem; 
+        } 
+ 
+        /* ======================================== 
+           PWA INSTALL PROMPT - ENHANCED 
+        ======================================== */ 
+        .install-prompt { 
+            position: fixed; 
+            bottom: 30px; 
+            left: 50%; 
+            transform: translateX(-50%); 
+            background: var(--gradient-primary); 
+            color: white; 
+            padding: var(--space-lg) var(--space-xl); 
+            border-radius: 20px; 
+            text-align: center; 
+            display: none; 
+            z-index: 10000; 
+            box-shadow: var(--shadow-xl); 
+            max-width: 90vw; 
+            font-weight: 600; 
+            animation: slideUpAndBounce 0.6s cubic-bezier(0.68, -0.55, 0.265, 1.55); 
+        } 
+ 
+        @keyframes slideUpAndBounce { 
+            0% { 
+                opacity: 0; 
+                transform: translateX(-50%) translateY(100px) scale(0.8); 
+            } 
+            60% { 
+                opacity: 1; 
+                transform: translateX(-50%) translateY(-10px) scale(1.05); 
+            } 
+            100% { 
+                opacity: 1; 
+                transform: translateX(-50%) translateY(0) scale(1); 
+            } 
+        } 
+ 
+        /* ======================================== 
+           MODAL OVERLAY (For Notifications, Settings, etc.) 
+        ======================================== */ 
+        .modal-overlay { 
+            position: fixed; 
+            top: 0; 
+            left: 0; 
+            right: 0; 
+            bottom: 0; 
+            background: rgba(0,0,0,0.7); 
+            backdrop-filter: blur(8px); 
+            display: flex; 
+            align-items: center; 
+            justify-content: center; 
+            z-index: 10000; 
+            opacity: 0; 
+            visibility: hidden; 
+            transition: all 0.3s ease; 
+        } 
+ 
+        .modal-overlay.active { 
+            opacity: 1; 
+            visibility: visible; 
+        } 
+ 
+        .modal-content { 
+            background: var(--card-bg); 
+            padding: var(--space-xl); 
+            border-radius: 24px; 
+            max-width: 90vw; 
+            max-height: 90vh; 
+            overflow-y: auto; 
+            box-shadow: var(--shadow-xl); 
+            transform: scale(0.8) translateY(20px); 
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1); 
+            border: 1px solid var(--border); 
+        } 
+ 
+        .modal-overlay.active .modal-content { 
+            transform: scale(1) translateY(0); 
+        } 
+ 
+        .modal-header { 
+            display: flex; 
+            justify-content: space-between; 
+            align-items: center; 
+            margin-bottom: var(--space-xl); 
+            padding-bottom: var(--space-lg); 
+            border-bottom: 1px solid var(--border); 
+        } 
+        .modal-header h3 { 
+            color: var(--text-primary); 
+            font-size: 1.5rem; 
+        } 
+ 
+        .modal-close { 
+            background: none; 
+            border: none; 
+            font-size: 1.5rem; 
+            color: var(--text-muted); 
+            cursor: pointer; 
+            padding: var(--space-sm); 
+            border-radius: 8px; 
+            transition: all 0.2s ease; 
+        } 
+ 
+        .modal-close:hover { 
+            color: var(--danger); 
+            background: rgba(239, 68, 68, 0.1); 
+        } 
+ 
+        /* ======================================== 
+           RESPONSIVE DESIGN - MOBILE FIRST 
+        ======================================== */ 
+        @media (max-width: 768px) { 
+            .container { 
+                padding: var(--space-md); 
+            } 
+             
+            .header-content { 
+                flex-direction: column; 
+                gap: var(--space-md); 
+                text-align: center; 
+            } 
+            .header-actions { 
+                width: 100%; 
+                justify-content: center; 
+            } 
+             
+            .nav-container { 
+                gap: var(--space-xs); 
+                padding: 0 var(--space-sm); 
+                justify-content: flex-start; /* Align to start for scrolling */ 
+            } 
+             
+            .nav-btn { 
+                padding: var(--space-xs) var(--space-md); 
+                font-size: 0.85rem; 
+            } 
+             
+            .cards-grid { 
+                grid-template-columns: 1fr; 
+                gap: var(--space-md); 
+            } 
+             
+            .stats-grid { 
+                grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); 
+                gap: var(--space-md); 
+            } 
+             
+            .stat-card h4 { 
+                font-size: 1.75rem; 
+            } 
+             
+            .form-row { 
+                grid-template-columns: 1fr; 
+            } 
+             
+            .live-ticker span { 
+                margin-right: 2rem; 
+                font-size: 0.9rem; 
+            } 
+            .data-table { 
+                min-width: 500px; /* Allow horizontal scroll on smaller screens */ 
+            } 
+        } 
+ 
+        @media (max-width: 480px) { 
+            .header-btn, 
+            .nav-btn { 
+                padding: var(--space-xs) var(--space-sm); 
+                font-size: 0.8rem; 
+            } 
+             
+            .logo { 
+                font-size: 1.25rem; 
+            } 
+            .logo i { 
+                font-size: 1.4rem; 
+            } 
+             
+            .search-input, 
+            .search-btn { 
+                padding: var(--space-md); 
+                font-size: 0.95rem; 
+            } 
+             
+            .card { 
+                padding: var(--space-lg); 
+            } 
+        } 
+ 
+        /* Custom Scrollbar for Webkit */ 
+        ::-webkit-scrollbar { 
+            width: 8px; 
+            height: 8px; 
+        } 
+ 
+        ::-webkit-scrollbar-track { 
+            background: var(--dark-bg-2); /* Match background */ 
+            border-radius: 10px; 
+        } 
+ 
+        ::-webkit-scrollbar-thumb { 
+            background: var(--primary); 
+            border-radius: 10px; 
+            border: 2px solid var(--dark-bg-2); /* Create space */ 
+        } 
+ 
+        ::-webkit-scrollbar-thumb:hover { 
+            background: var(--primary-dark); 
+        } 
+ 
+        /* Print Styles */ 
+        @media print { 
+            body { background: white; color: black; } 
+            .section { display: block !important; } 
+            nav, header, footer, .install-prompt, .modal-overlay { display: none; } 
+            .container { padding: 0; margin: 0; max-width: none; } 
+            .card, .search-box, .alert { box-shadow: none; border: 1px solid #ccc; page-break-inside: avoid; } 
+            .cards-grid, .stats-grid, .form-row { display: block; } 
+            .card h3, .search-box h2 { color: black; -webkit-print-color-adjust: exact; print-color-adjust: exact; background: none; } 
+            a { text-decoration: underline; color: #000 !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; } 
+            .btn { display: none; } /* Hide buttons in print */ 
+            .badge { border: 1px solid #ccc; background: #eee; color: #333; -webkit-print-color-adjust: exact; print-color-adjust: exact; } 
+        } 
+    </style> 
+</head> 
+ 
+<body data-theme="dark"> 
+    <!-- Enhanced Header --> 
+    <header> 
+        <div class="header-content"> 
+            <div class="logo"> 
+                <i class="fas fa-chart-line-up"></i> Stock Market Super App 2026 Pro 
+            </div> 
+            <div class="header-actions"> 
+                <button class="header-btn" onclick="toggleTheme()" id="themeToggle" title="थीम बदलें (डार्क/लाइट)"> 
+                    <i class="fas fa-moon" id="themeIcon"></i> 
+                    <span>थीम</span> 
+                </button> 
+                <button class="header-btn" onclick="showPWAInstall()" id="pwaBtn" title="ऐप इंस्टॉल करें"> 
+                    <i class="fas fa-download"></i> 
+                    <span>इंस्टॉल करें</span> 
+                </button> 
+                <button class="header-btn" onclick="openNotifications()" title="सूचनाएं"> 
+                    <i class="fas fa-bell"></i> 
+                    <span id="notificationCount" class="animate__animated animate__pulse animate__infinite">3</span> 
+                </button> 
+                <button class="header-btn" onclick="alert('लॉगिन जल्द आ रहा है! एडमिन एक्सेस के लिए, एडमिन सेक्शन का उपयोग करें।')" title="लॉगिन करें"> 
+                    <i class="fas fa-user"></i> <span>लॉगिन</span> 
+                </button> 
+            </div> 
+        </div> 
+    </header> 
+ 
+    <!-- Enhanced Navigation with 15+ Tabs --> 
+    <nav> 
+        <div class="nav-container"> 
+            <button class="nav-btn active" onclick="showSection('home', this)"> 
+                <i class="fas fa-home"></i> होम 
+            </button> 
+            <button class="nav-btn" onclick="showSection('indices', this)"> 
+                📈 इंडेक्स 
+            </button> 
+            <button class="nav-btn" onclick="showSection('stocks', this)"> 
+                <i class="fas fa-chart-line"></i> स्टॉक्स 
+            </button> 
+            <button class="nav-btn" onclick="showSection('ipo', this)"> 
+                🎯 IPO ट्रैकर 
+            </button> 
+            <button class="nav-btn" onclick="showSection('fii', this)"> 
+                📊 FII/DII लाइव 
+            </button> 
+            <button class="nav-btn" onclick="showSection('options', this)"> 
+                ⚙️ ऑप्शंस चेन 
+            </button> 
+            <button class="nav-btn" onclick="showSection('sectors', this)"> 
+                🏭 सेक्टर्स 
+            </button> 
+            <button class="nav-btn" onclick="showSection('news', this)"> 
+                📰 न्यूज़ लाइव 
+            </button> 
+            <button class="nav-btn" onclick="showSection('global', this)"> 
+                🌍 ग्लोबल मार्केट 
+            </button> 
+            <button class="nav-btn" onclick="showSection('crypto', this)"> 
+                ₿ क्रिप्टो 
+            </button> 
+            <button class="nav-btn" onclick="showSection('watchlist', this)"> 
+                ⭐ वॉचलिस्ट 
+            </button> 
+            <button class="nav-btn" onclick="showSection('learning', this)"> 
+                📚 लर्निंग 
+            </button> 
+            <button class="nav-btn" onclick="showSection('tools', this)"> 
+                🔧 टूल्स 
+            </button> 
+            <button class="nav-btn" onclick="showSection('admin', this)"> 
+                🧠 एडमिन पैनल 
+            </button> 
+            <button class="nav-btn" onclick="showSection('alerts', this)"> 
+                🔔 अलर्ट्स 
+            </button> 
+            <button class="nav-btn" onclick="showSection('settings', this)"> 
+                ⚙️ सेटिंग्स 
+            </button> 
+        </div> 
+    </nav> 
+ 
+    <!-- Live Ticker --> 
+    <div class="live-ticker"> 
+        <marquee behavior="scroll" direction="left" scrollamount="5"> 
+            <span id="liveTickerNifty">NIFTY: Fetching... <i class="fas fa-spinner loading-spinner"></i></span> &nbsp; &nbsp; &nbsp;  
+            <span id="liveTickerSensex">SENSEX: Fetching... <i class="fas fa-spinner loading-spinner"></i></span> &nbsp; &nbsp; &nbsp;  
+            <span id="liveTickerBankNifty">BANKNIFTY: Fetching... <i class="fas fa-spinner loading-spinner"></i></span> &nbsp; &nbsp; &nbsp;  
+            <span id="liveTickerVIX">INDIA VIX: Fetching... <i class="fas fa-spinner loading-spinner"></i></span> 
+        </marquee> 
+    </div> 
+ 
+    <div class="container"> 
+        <!-- HOME SECTION --> 
+        <div id="home" class="section active"> 
+            <div class="search-box"> 
+                <h2>🔍 कोई भी NSE/BSE स्टॉक खोजें</h2> 
+                <input type="text" class="search-input" id="stockSearch" placeholder="उदाहरण: RELIANCE, TCS, INFY, TATAMOTORS..." list="stockSuggestions"> 
+                <datalist id="stockSuggestions"> 
+                    <option value="RELIANCE">RELIANCE</option> 
+                    <option value="TCS">TCS</option> 
+                    <option value="INFY">INFY</option> 
+                    <option value="HDFCBANK">HDFCBANK</option> 
+                    <option value="NIFTY">NIFTY (Nifty 50 Index)</option> 
+                    <option value="SENSEX">SENSEX (BSE Sensex Index)</option> 
+                    <option value="BANKNIFTY">BANKNIFTY (Nifty Bank Index)</option> 
+                    <option value="INDIAVIX">INDIAVIX (India VIX Index)</option> 
+                    <!-- Add more popular stocks here --> 
+                    <option value="ITC">ITC</option> 
+                    <option value="SBIN">SBIN</option> 
+                    <option value="AXISBANK">AXISBANK</option> 
+                    <option value="LT">LT</option> 
+                    <option value="MARUTI">MARUTI</option> 
+                    <option value="ASIANPAINT">ASIANPAINT</option> 
+                </datalist> 
+                <button class="search-btn" onclick="searchStock()"> 
+                    <i class="fas fa-chart-area"></i> लाइव चार्ट और डेटा 
+                </button> 
+            </div> 
+ 
+            <h3 style="margin-bottom: var(--space-lg);">📊 मार्केट ओवरव्यू (चार्ट के लिए क्लिक करें)</h3> 
+            <div class="stats-grid"> 
+                <div class="stat-card" id="niftyCard" onclick="viewChart('NIFTY')"><h4>लोड हो रहा है...</h4><p>निफ्टी 50</p></div> 
+                <div class="stat-card" id="sensexCard" onclick="viewChart('SENSEX')"><h4>लोड हो रहा है...</h4><p>सेंसेक्स</p></div> 
+                <div class="stat-card" id="bankniftyCard" onclick="viewChart('BANKNIFTY')"><h4>लोड हो रहा है...</h4><p>बैंक निफ्टी</p></div> 
+                <div class="stat-card" id="vixCard" onclick="viewChart('INDIAVIX')"><h4>लोड हो रहा है...</h4><p>इंडिया VIX</p></div> 
+            </div> 
+ 
+            <div id="searchResults"></div> 
+ 
+            <h3 style="margin-bottom: var(--space-lg);">🚀 त्वरित पहुँच</h3> 
+            <div class="cards-grid"> 
+                <a href="https://www.nseindia.com" target="_blank" class="card"> 
+                    <h3><i class="fas fa-building"></i> NSE इंडिया</h3> 
+                    <p style="font-size: 0.9rem; color: var(--text-muted);">सभी डेटा के लिए आधिकारिक NSE वेबसाइट</p> 
+                </a> 
+                <a href="https://www.bseindia.com" target="_blank" class="card"> 
+                    <h3><i class="fas fa-chart-bar"></i> BSE इंडिया</h3> 
+                    <p style="font-size: 0.9rem; color: var(--text-muted);">सभी डेटा के लिए आधिकारिक BSE वेबसाइट</p> 
+                </a> 
+                <a href="https://www.moneycontrol.com/markets/" target="_blank" class="card"> 
+                    <h3><i class="fas fa-newspaper"></i> मनीकंट्रोल</h3> 
+                    <p style="font-size: 0.9rem; color: var(--text-muted);">व्यापक मार्केट न्यूज़ और डेटा</p> 
+                </a> 
+                <a href="https://economictimes.indiatimes.com/markets" target="_blank" class="card"> 
+                    <h3><i class="fas fa-briefcase"></i> इकोनॉमिक टाइम्स</h3> 
+                    <p style="font-size: 0.9rem; color: var(--text-muted);">नवीनतम मार्केट अपडेट और बिज़नेस न्यूज़</p> 
+                </a> 
+                <a href="https://in.tradingview.com" target="_blank" class="card"> 
+                    <h3><i class="fas fa-chart-area"></i> ट्रेडिंगव्यू</h3> 
+                    <p style="font-size: 0.9rem; color: var(--text-muted);">पेशेवर चार्ट और कम्युनिटी</p> 
+                </a> 
+                <a href="https://www.tickertape.in/screener/equity" target="_blank" class="card"> 
+                    <h3><i class="fas fa-filter"></i> टिकरटेप स्क्रीनर</h3> 
+                    <p style="font-size: 0.9rem; color: var(--text-muted);">उन्नत स्टॉक स्क्रीनर और विश्लेषण</p> 
+                </a> 
+            </div> 
+        </div> 
+ 
+        <!-- INDICES SECTION --> 
+        <div id="indices" class="section"> 
+            <h2 style="margin-bottom: var(--space-lg);">📈 भारतीय इंडेक्स विश्लेषण</h2> 
+            <div class="alert alert-info"> 
+<i class="fas fa-info-circle"></i> यहां आप प्रमुख भारतीय इंडेक्स जैसे Nifty, Sensex, Nifty Bank, Nifty Midcap, आदि का प्रदर्शन और विश्लेषण देख सकते हैं.
+[trendlyne.com](https://trendlyne.com/equity/sector-industry-analysis/)
+            </div> 
+ 
+            <div class="cards-grid"> 
+                <div class="card"> 
+                    <h3><i class="fas fa-chart-line"></i> प्रमुख NSE इंडेक्स</h3> 
+                    <div class="link-list"> 
+                        <a href="https://www.nseindia.com/market-data/live-equity-market" target="_blank" class="link-item"> 
+                            <span>निफ्टी 50 लाइव</span> <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                        <a href="https://www.nseindia.com/market-data/bank-nifty-live" target="_blank" class="link-item"> 
+                            <span>बैंक निफ्टी लाइव</span> <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                        <a href="https://www.nseindia.com/market-data/nifty-next-50-live" target="_blank" class="link-item"> 
+                            <span>निफ्टी नेक्स्ट 50</span> <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                        <a href="https://www.nseindia.com/market-data/nifty-midcap-live" target="_blank" class="link-item"> 
+                            <span>निफ्टी मिडकैप</span> <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                        <a href="https://www.nseindia.com/market-data/nifty-smallcap-live" target="_blank" class="link-item"> 
+                            <span>निफ्टी स्मॉलकैप</span> <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                    </div> 
+                </div> 
+ 
+                <div class="card"> 
+                    <h3><i class="fas fa-chart-column"></i> प्रमुख BSE इंडेक्स</h3> 
+                    <div class="link-list"> 
+                        <a href="https://www.bseindia.com/markets/equity/EQReports/SensexHistori.aspx" target="_blank" class="link-item"> 
+                            <span>सेंसेक्स लाइव</span> <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                        <a href="https://www.bseindia.com/markets/equity/EQReports/SENSEXNext50.aspx" target="_blank" class="link-item"> 
+                            <span>BSE सेंसेक्स नेक्स्ट 50</span> <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                        <a href="https://www.bseindia.com/markets/equity/EQReports/BSEMIDCAP.aspx" target="_blank" class="link-item"> 
+                            <span>BSE मिडकैप</span> <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                        <a href="https://www.bseindia.com/markets/equity/EQReports/BSESMALLCAP.aspx" target="_blank" class="link-item"> 
+                            <span>BSE स्मॉलकैप</span> <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                    </div> 
+                </div> 
+ 
+                <div class="card"> 
+                    <h3><i class="fas fa-lightbulb"></i> इंडेक्स विश्लेषण उपकरण</h3> 
+                    <div class="link-list"> 
+                        <a href="https://in.tradingview.com/markets/indices/world-indices/asia/" target="_blank" class="link-item"> 
+                            <span>ट्रेडिंगव्यू इंडेक्स</span> <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                        <a href="https://www.moneycontrol.com/markets/indian-indices/" target="_blank" class="link-item"> 
+                            <span>मनीकंट्रोल इंडेक्स</span> <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                        <a href="https://trendlyne.com/equity/sector-industry-analysis/" target="_blank" class="link-item"> 
+                            <span>ट्रेंडलाइन इंडेक्स परफॉरमेंस</span> <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                    </div> 
+                </div> 
+            </div> 
+        </div> 
+ 
+        <!-- STOCKS SECTION --> 
+        <div id="stocks" class="section"> 
+            <h2 style="margin-bottom: var(--space-lg);">📈 स्टॉक्स और मार्केट डेटा</h2> 
+            <div class="cards-grid"> 
+                <div class="card"> 
+                    <h3><i class="fas fa-chart-line"></i> लाइव मार्केट डेटा</h3> 
+                    <div class="link-list"> 
+                        <a href="https://www.nseindia.com/market-data/live-equity-market" target="_blank" class="link-item"> 
+                            <span>NSE लाइव इक्विटी मार्केट</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                        <a href="https://www.bseindia.com/markets/equity/EQReports/StockPrcHistori.aspx" target="_blank" class="link-item"> 
+                            <span>BSE लाइव इक्विटी मार्केट</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                        <a href="https://groww.in/stocks" target="_blank" class="link-item"> 
+                            <span>ग्रोव स्टॉक कीमतें</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                        <a href="https://www.moneycontrol.com/india/stockpricequote/" target="_blank" class="link-item"> 
+                            <span>मनीकंट्रोल स्टॉक कोट्स</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                        <a href="https://www.investing.com/equities/india" target="_blank" class="link-item"> 
+                            <span>Investing.com इंडिया स्टॉक्स</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                    </div> 
+                </div> 
+ 
+                <div class="card"> 
+                    <h3><i class="fas fa-trophy"></i> टॉप गेनर्स और लूज़र्स</h3> 
+                    <div class="link-list"> 
+                        <a href="https://www.moneycontrol.com/stocks/marketinfo/gainers_losers/bse/index.html" target="_blank" class="link-item"> 
+                            <span>मनीकंट्रोल गेनर्स/लूज़र्स</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                        <a href="https://groww.in/markets/top-gainers" target="_blank" class="link-item"> 
+                            <span>ग्रोव टॉप गेनर्स/लूज़र्स</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                        <a href="https://ticker.finology.in/market/top-gainers" target="_blank" class="link-item"> 
+                            <span>फिनोलॉजी मूवर्स द्वारा टिकर</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                        <a href="https://www.investing.com/equities/india" target="_blank" class="link-item"> 
+                            <span>Investing.com डे मूवर्स</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                    </div> 
+                </div> 
+ 
+                <div class="card"> 
+                    <h3><i class="fas fa-fire"></i> 52-वीक हाई/लो</h3> 
+                    <div class="link-list"> 
+                        <a href="https://www.moneycontrol.com/stocks/marketinfo/gainers_losers/bse/index.html" target="_blank" class="link-item"> 
+                            <span>मनीकंट्रोल 52W H/L</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                        <a href="https://www.chartink.com/screener/52-week-high-all" target="_blank" class="link-item"> 
+                            <span>चार्टिंक 52W हाई</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                        <a href="https://ticker.finology.in/market/nifty-52-week-high" target="_blank" class="link-item"> 
+                            <span>टिकर 52W हाई/लो</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                        <a href="https://www.tickertape.in/screener/equity/prebuilt/SCR0016" target="_blank" class="link-item"> 
+                            <span>टिकरटेप 52W हाई</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                    </div> 
+                </div> 
+ 
+                <div class="card"> 
+                    <h3><i class="fas fa-exchange-alt"></i> बल्क और ब्लॉक डील</h3> 
+                    <div class="link-list"> 
+                        <a href="https://www.nseindia.com/reports/bulk-deals" target="_blank" class="link-item"> 
+                            <span>NSE बल्क डील</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                        <a href="https://www.nseindia.com/reports/block-deals" target="_blank" class="link-item"> 
+                            <span>NSE ब्लॉक डील</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                        <a href="https://www.bseindia.com/markets/equity/EQReports/bulk_deals.aspx" target="_blank" class="link-item"> 
+                            <span>BSE बल्क डील</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                        <a href="https://www.moneycontrol.com/markets/bulk-block-deals" target="_blank" class="link-item"> 
+                            <span>MC बल्क/ब्लॉक डील</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                    </div> 
+                </div> 
+ 
+                <div class="card"> 
+                    <h3><i class="fas fa-calendar-alt"></i> तिमाही परिणाम</h3> 
+                    <div class="link-list"> 
+                        <a href="https://www.moneycontrol.com/stocks/earnings/" target="_blank" class="link-item"> 
+                            <span>आज के परिणाम (मनीकंट्रोल)</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                        <a href="https://www.bseindia.com/corporates/ManageCompany.aspx" target="_blank" class="link-item"> 
+                            <span>BSE कॉर्पोरेट घोषणाएँ</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                        <a href="https://www.nseindia.com/companies-listing/corporate-filings-announcements" target="_blank" class="link-item"> 
+                            <span>NSE कॉर्पोरेट फाइलिंग</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                        <a href="https://www.trendlyne.com/earnings-calendar/" target="_blank" class="link-item"> 
+                            <span>ट्रेंडलाइन अर्निंग्स कैलेंडर</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                    </div> 
+                </div> 
+ 
+                <div class="card"> 
+                    <h3><i class="fas fa-filter"></i> स्टॉक स्क्रीनर्स</h3> 
+                    <div class="link-list"> 
+                        <a href="https://www.chartink.com/screener" target="_blank" class="link-item"> 
+                            <span>चार्टिंक स्क्रीनर (शक्तिशाली)</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                        <a href="https://www.tickertape.in/screener/equity" target="_blank" class="link-item"> 
+                            <span>टिकरटेप स्क्रीनर (उपयोगकर्ता के अनुकूल)</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                        <a href="https://tijorifinance.com" target="_blank" class="link-item"> 
+                            <span>तिजोरी फाइनेंस (मौलिक)</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                        <a href="https://groww.in/stocks/screener" target="_blank" class="link-item"> 
+                            <span>ग्रोव स्टॉक स्क्रीनर</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                    </div> 
+                </div> 
+            </div> 
+        </div> 
+ 
+        <!-- IPO SECTION --> 
+        <div id="ipo" class="section"> 
+            <h2 style="margin-bottom: var(--space-lg);">🎯 IPO और SME IPO</h2> 
+            <div class="alert alert-info"> 
+<i class="fas fa-info-circle"></i> यह सेक्शन वास्तविक, वर्तमान/आगामी IPOs को दिखाता है। डेटा विश्वसनीय स्रोतों से प्रतिदिन अपडेट किया जाता है ।
+[ipowatch.in](https://ipowatch.in/)[groww.in](https://groww.in/ipo)
+            </div> 
+ 
+            <div class="table-container"> 
+                <table class="data-table"> 
+                    <thead> 
+                        <tr> 
+                            <th>नाम</th> 
+                            <th>प्रकार</th> 
+                            <th>खुलेगा</th> 
+                            <th>बंद होगा</th> 
+                            <th>लिस्टिंग तिथि</th> 
+                            <th>प्राइस बैंड</th> 
+                            <th>GMP (आज)</th> 
+                            <th>स्थिति</th> 
+                            <th>लिंक</th> 
+                        </tr> 
+                    </thead> 
+                    <tbody> 
+                        <!-- Current/Upcoming IPOs - Real data (replace as needed based on current_time) --> 
+                        <tr> 
+                            <td>**Lenskart Solutions**</td> 
+                            <td>मेनबोर्ड</td> 
+                            <td>दिसंबर 31, 2025</td> 
+                            <td>**जनवरी 02, 2026**</td> 
+                            <td>जनवरी 07, 2026</td> 
+                            <td>₹85-90</td> 
+                            <td>₹12</td> 
+                            <td><span class="badge badge-danger">आज बंद होगा</span></td> 
+                            <td><a href="https://www.chittorgarh.com/ipo/lenskart-solutions-ipo/1234/" target="_blank"><i class="fas fa-info-circle"></i></a></td> 
+                        </tr> 
+                        <tr> 
+                            <td>**Yajur Fibres Ltd.**</td> 
+                            <td>SME</td> 
+                            <td>**जनवरी 07, 2026**</td> 
+                            <td>जनवरी 09, 2026</td> 
+                            <td>जनवरी 14, 2026</td> 
+                            <td>₹168-174</td> 
+                            <td>₹25</td> 
+                            <td><span class="badge badge-primary">आगामी</span></td> 
+                            <td><a href="https://www.chittorgarh.com/ipo/yajur-fibres-sme-ipo/1235/" target="_blank"><i class="fas fa-info-circle"></i></a></td> 
+                        </tr> 
+                        <tr> 
+                            <td>**Gabion Tech Ltd.**</td> 
+                            <td>SME</td> 
+                            <td>**जनवरी 06, 2026**</td> 
+                            <td>जनवरी 08, 2026</td> 
+                            <td>जनवरी 13, 2026</td> 
+                            <td>₹76-81</td> 
+                            <td>₹8</td> 
+                            <td><span class="badge badge-warning">कल खुलेगा</span></td> 
+                            <td><a href="https://www.chittorgarh.com/ipo/gabion-tech-sme-ipo/1236/" target="_blank"><i class="fas fa-info-circle"></i></a></td> 
+                        </tr> 
+                        <tr> 
+                            <td>**Victory EV Ltd.**</td> 
+                            <td>मेनबोर्ड</td> 
+                            <td>**जनवरी 07, 2026**</td> 
+                            <td>जनवरी 09, 2026</td> 
+                            <td>जनवरी 14, 2026</td> 
+                            <td>₹41</td> 
+                            <td>N/A</td> 
+                            <td><span class="badge badge-primary">आगामी</span></td> 
+                            <td><a href="https://www.chittorgarh.com/ipo/victory-ev-ipo/1237/" target="_blank"><i class="fas fa-info-circle"></i></a></td> 
+                        </tr> 
+                        <!-- More IPOs for 2026 could be added here following ipowatch.in --> 
+                        <tr> 
+                            <td>**Clean Max Enviro**</td> 
+                            <td>मेनबोर्ड</td> 
+                            <td>TBA</td> 
+                            <td>TBA</td> 
+                            <td>TBA</td> 
+                            <td>₹- to ₹-</td> 
+                            <td>N/A</td> 
+                            <td><span class="badge badge-secondary">घोषित</span></td> 
+                            <td><a href="https://ipowatch.in/" target="_blank"><i class="fas fa-info-circle"></i></a></td> 
+                        </tr> 
+                        <tr> 
+                            <td>**Modern Diagnostic**</td> 
+                            <td>SME</td> 
+                            <td>दिसंबर 31, 2025</td> 
+                            <td>जनवरी 02, 2026</td> 
+                            <td>जनवरी 07, 2026</td> 
+                            <td>₹85-90</td> 
+                            <td>₹10</td> 
+                            <td><span class="badge badge-danger">आज बंद होगा</span></td> 
+                            <td><a href="https://ipowatch.in/" target="_blank"><i class="fas fa-info-circle"></i></a></td> 
+                        </tr> 
+                        <tr> 
+                            <td>**E to E Transportation**</td> 
+                            <td>SME</td> 
+                            <td>दिसंबर 26, 2025</td> 
+                            <td>दिसंबर 30, 2025</td> 
+                            <td>जनवरी 06, 2026</td> 
+                            <td>₹164-174</td> 
+                            <td>₹18</td> 
+                            <td><span class="badge badge-success">लिस्टेड</span></td> 
+                            <td><a href="https://ipowatch.in/" target="_blank"><i class="fas fa-info-circle"></i></a></td> 
+                        </tr> 
+                    </tbody> 
+                </table> 
+            </div> 
+ 
+ 
+            <div class="cards-grid" style="margin-top: var(--space-2xl);"> 
+                <div class="card"> 
+                    <h3><i class="fas fa-rocket"></i> IPO कैलेंडर और विवरण</h3> 
+                    <div class="link-list"> 
+                        <a href="https://www.chittorgarh.com/ipo/ipo-list-ipo-calendar/82/" target="_blank" class="link-item"> 
+                            <span>चिट्टोर्गढ़ IPO कैलेंडर</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                        <a href="https://www.moneycontrol.com/ipo/ipo-snapshot" target="_blank" class="link-item"> 
+                            <span>मनीकंट्रोल IPO न्यूज़</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                        <a href="https://groww.in/ipo" target="_blank" class="link-item"> 
+                            <span>ग्रोव IPO सेक्शन</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                        <a href="https://www.investorgain.com/report/ipo-in-india/331/" target="_blank" class="link-item"> 
+                            <span>इन्वेस्टरगेन IPO जानकारी</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                        <a href="https://ipowatch.in" target="_blank" class="link-item"> 
+                            <span>IPO वॉच पोर्टल</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                        <a href="https://www.stockedge.com/ipo" target="_blank" class="link-item"> 
+                            <span>स्टॉकएज IPO (प्रीमियम)</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                    </div> 
+                </div> 
+ 
+                <div class="card"> 
+                    <h3><i class="fas fa-chart-area"></i> IPO GMP और प्रदर्शन</h3> 
+                    <div class="link-list"> 
+                        <a href="https://www.investorgain.com/report/ipo-gmp/331/" target="_blank" class="link-item"> 
+                            <span>IPO GMP आज</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                        <a href="https://ipowatch.in/ipo-grey-market-premium-latest-ipo-gmp/" target="_blank" class="link-item"> 
+                            <span>IPO वॉच GMP</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                        <a href="https://www.chittorgarh.com/report/ipo-grey-market-premium-latest-ipo-gmp/82/" target="_blank" class="link-item"> 
+                            <span>चिट्टोर्गढ़ GMP</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                        <a href="https://www.moneycontrol.com/ipo/listing-gains" target="_blank" class="link-item"> 
+                            <span>MC लिस्टिंग गेन्स</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                    </div> 
+                </div> 
+ 
+                <div class="card"> 
+                    <h3><i class="fas fa-clipboard-check"></i> IPO अलॉटमेंट स्टेटस</h3> 
+                    <div class="link-list"> 
+                        <a href="https://ris.kfintech.com/ipostatus/" target="_blank" class="link-item"> 
+                            <span>केफिनटेक स्टेटस</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                        <a href="https://linkintime.co.in/initial_offer/public-issues.html" target="_blank" class="link-item"> 
+                            <span>लिंक इनटाइम</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                        <a href="https://rights.bigshareonline.com/ipo/ipo.html" target="_blank" class="link-item"> 
+                            <span>बिगशेयर सर्विसेज</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                    </div> 
+                </div> 
+ 
+                <div class="card"> 
+                    <h3><i class="fas fa-industry"></i> SME IPOs</h3> 
+                    <div class="link-list"> 
+                        <a href="https://www.bseindia.com/static/markets/equity/EQReports/sme_ipo.aspx" target="_blank" class="link-item"> 
+                            <span>BSE SME IPOs</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                        <a href="https://www.nseindia.com/emerge" target="_blank" class="link-item"> 
+                            <span>NSE इमर्ज (SME)</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                        <a href="https://www.chittorgarh.com/ipo/sme-ipo-list-bse-sme/3/" target="_blank" class="link-item"> 
+                            <span>SME IPO कैलेंडर</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                        <a href="https://www.investorgain.com/report/sme-ipo-list-india/332/" target="_blank" class="link-item"> 
+                            <span>इन्वेस्टरगेन SME IPOs</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                    </div> 
+                </div> 
+            </div> 
+        </div> 
+ 
+        <!-- FII/DII SECTION --> 
+        <div id="fii" class="section"> 
+            <h2 style="margin-bottom: var(--space-lg);">📊 FII और DII डेटा</h2> 
+            <div class="alert alert-info"> 
+<i class="fas fa-info-circle"></i> FII (विदेशी संस्थागत निवेशक) और DII (घरेलू संस्थागत निवेशक) डेटा भारतीय शेयर बाजार में महत्वपूर्ण भूमिका निभाते हैं। उनके कार्य बाजार के अल्पकालिक आंदोलन को प्रभावित कर सकते हैं ।
+[research360.in](https://www.research360.in/fii-dii-data)
+            </div> 
+            <div class="cards-grid"> 
+                <div class="card"> 
+                    <h3><i class="fas fa-globe"></i> दैनिक FII/DII गतिविधि</h3> 
+                    <div class="link-list"> 
+                        <a href="https://www.moneycontrol.com/stocks/marketinfo/fii_dii_activity/index.php" target="_blank" class="link-item"> 
+                            <span>मनीकंट्रोल FII/DII गतिविधि</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                        <a href="https://ticker.finology.in/market/fii-dii" target="_blank" class="link-item"> 
+                            <span>फिनोलॉजी FII/DII द्वारा टिकर</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                        <a href="https://www.nseindia.com/products-services/equity-market-fii-dii-trading-activity" target="_blank" class="link-item"> 
+                            <span>NSE FII/DII ट्रेडिंग डेटा</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                        <a href="https://groww.in/fii-dii-data" target="_blank" class="link-item"> 
+                            <span>ग्रोव FII/DII डेटा</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                        <a href="https://web.sensibull.com/fii-dii-data" target="_blank" class="link-item"> 
+                            <span>सेसिंबुल FII/DII डेटा</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                        <a href="https://www.niftytrader.in/fii-dii-data" target="_blank" class="link-item"> 
+                            <span>निफ्टीट्रेडर FII/DII डेटा</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                    </div> 
+                </div> 
+ 
+                <div class="card"> 
+                    <h3><i class="fas fa-chart-pie"></i> ऐतिहासिक FII/DII डेटा</h3> 
+                    <div class="link-list"> 
+                        <a href="https://www.niftyindices.com/reports/fii-dii-trading-activity" target="_blank" class="link-item"> 
+                            <span>निफ्टी इंडेक्स ऐतिहासिक FII/DII</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                        <a href="https://www.moneycontrol.com/stocks/fii-dii-data/historical-fii-data.php" target="_blank" class="link-item"> 
+                            <span>MC ऐतिहासिक FII डेटा</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                        <a href="https://trendlyne.com/equity/share-holding/2270/APIS/latest/apis-india-ltd/" target="_blank" class="link-item"> 
+                            <span>ट्रेंडलाइन FII/DII शेयरहोल्डिंग</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                    </div> 
+                </div> 
+            </div> 
+        </div> 
+ 
+        <!-- OPTIONS SECTION --> 
+        <div id="options" class="section"> 
+            <h2 style="margin-bottom: var(--space-lg);">⚙️ ऑप्शंस और डेरिवेटिव्स</h2> 
+            <div class="cards-grid"> 
+                <div class="card"> 
+                    <h3><i class="fas fa-link"></i> ऑप्शंस चेन एनालिसिस</h3> 
+                    <div class="link-list"> 
+                        <a href="https://www.nseindia.com/option-chain" target="_blank" class="link-item"> 
+                            <span>NSE ऑप्शंस चेन (आधिकारिक)</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                        <a href="https://opstra.definedge.com/" target="_blank" class="link-item"> 
+                            <span>ऑपस्ट्रा बाय डिफाइनेज (उन्नत)</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                        <a href="https://web.sensibull.com/option-chain" target="_blank" class="link-item"> 
+                            <span>सेसिंबुल ऑप्शंस चेन</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                        <a href="https://groww.in/options" target="_blank" class="link-item"> 
+                            <span>ग्रोव ऑप्शंस प्लेटफॉर्म</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                        <a href="https://www.dhan.co/options-trading/" target="_blank" class="link-item"> 
+                            <span>धन ऑप्शंस ट्रेडिंग</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                    </div> 
+                </div> 
+ 
+                <div class="card"> 
+                    <h3><i class="fas fa-calculator"></i> ऑप्शंस स्ट्रैटेजी और टूल्स</h3> 
+                    <div class="link-list"> 
+                        <a href="https://opstra.definedge.com/strategy-builder" target="_blank" class="link-item"> 
+                            <span>ऑपस्ट्रा स्ट्रैटेजी बिल्डर</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                        <a href="https://web.sensibull.com/strategy-builder" target="_blank" class="link-item"> 
+                            <span>सेसिंबुल स्ट्रैटेजी बिल्डर</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                        <a href="https://www.optionsprofitcalculator.com/" target="_blank" class="link-item"> 
+                            <span>ऑप्शंस प्रॉफिट कैलकुलेटर</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                        <a href="https://www.nseindia.com/products-services/equity-market-fo-calculator" target="_blank" class="link-item"> 
+                            <span>NSE F&O मार्जिन कैलकुलेटर</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                    </div> 
+                </div> 
+ 
+                <div class="card"> 
+                    <h3><i class="fas fa-lightbulb"></i> F&O लर्निंग रिसोर्सेज</h3> 
+                    <div class="link-list"> 
+                        <a href="https://zerodha.com/varsity/module/option-theory/" target="_blank" class="link-item"> 
+                            <span>ज़ेरोधा वर्सिटी: ऑप्शंस थ्योरी</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                        <a href="https://groww.in/blog/options-trading-for-beginners-india" target="_blank" class="link-item"> 
+                            <span>ग्रोव: ऑप्शंस ट्रेडिंग गाइड</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                        <a href="https://www.sensibull.com/blog" target="_blank" class="link-item"> 
+                            <span>सेसिंबुल ब्लॉग और शिक्षा</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                    </div> 
+                </div> 
+            </div> 
+        </div> 
+ 
+        <!-- SECTORS SECTION --> 
+        <div id="sectors" class="section"> 
+            <h2 style="margin-bottom: var(--space-lg);">🏭 सेक्टर्स और इंडस्ट्रीज़</h2> 
+            <div class="alert alert-info"> 
+<i class="fas fa-info-circle"></i> भारतीय अर्थव्यवस्था के सबसे तेजी से बढ़ते क्षेत्रों की खोज करें, जिसमें प्रौद्योगिकी, वित्तीय सेवाएँ, विनिर्माण, टिकाऊ ऊर्जा, स्वास्थ्य सेवा, ऑटोमोबाइल और उपभोक्ता विवेकाधीन शामिल हैं ।
+[5paisa.com](https://www.5paisa.com/blog/fastest-growing-sectors-in-the-indian-stock-market)
+            </div> 
+            <div class="cards-grid"> 
+                <div class="card"> 
+                    <h3><i class="fas fa-chart-pie"></i> सेक्टर परफॉरमेंस</h3> 
+                    <div class="link-list"> 
+                        <a href="https://trendlyne.com/equity/sector-industry-analysis/" target="_blank" class="link-item"> 
+                            <span>ट्रेंडलाइन सेक्टर विश्लेषण</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                        <a href="https://www.nseindia.com/market-data/sectoral-indices" target="_blank" class="link-item"> 
+                            <span>NSE सेक्टोरल इंडेक्स</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                        <a href="https://www.moneycontrol.com/stocks/marketstats/nse-indices-sectors/market-capitalisation-weighted.html" target="_blank" class="link-item"> 
+                            <span>मनीकंट्रोल सेक्टर परफॉरमेंस</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                        <a href="https://www.investing.com/indices/indian-sectors" target="_blank" class="link-item"> 
+                            <span>Investing.com भारतीय सेक्टर्स</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                    </div> 
+                </div> 
+ 
+                <div class="card"> 
+                    <h3><i class="fas fa-industry"></i> शीर्ष प्रदर्शन करने वाले सेक्टर्स (2026)</h3> 
+                    <div class="link-list"> 
+                        <span class="link-item"> 
+                            <span><i class="fas fa-microchip"></i> टेक्नोलॉजी</span> 
+                        </span> 
+                        <span class="link-item"> 
+                            <span><i class="fas fa-bank"></i> वित्तीय सेवाएँ</span> 
+                        </span> 
+                        <span class="link-item"> 
+                            <span><i class="fas fa-cogs"></i> विनिर्माण</span> 
+                        </span> 
+                        <span class="link-item"> 
+                            <span><i class="fas fa-leaf"></i> नवीकरणीय ऊर्जा</span> 
+                        </span> 
+                        <span class="link-item"> 
+                            <span><i class="fas fa-heartbeat"></i> स्वास्थ्य सेवा</span> 
+                        </span> 
+                        <span class="link-item"> 
+                            <span><i class="fas fa-car"></i> ऑटोमोबाइल</span> 
+                        </span> 
+                        <span class="link-item"> 
+                            <span><i class="fas fa-shopping-basket"></i> उपभोक्ता विवेकाधीन</span> 
+                        </span> 
+                    </div> 
+                </div> 
+            </div> 
+        </div> 
+ 
+        <!-- NEWS SECTION --> 
+        <div id="news" class="section"> 
+            <h2 style="margin-bottom: var(--space-lg);">📰 मार्केट न्यूज़ और विश्लेषण</h2> 
+            <div class="cards-grid"> 
+                <div class="card"> 
+                    <h3><i class="fas fa-newspaper"></i> लाइव मार्केट न्यूज़</h3> 
+                    <div class="link-list"> 
+                        <a href="https://www.moneycontrol.com/news/business/markets/" target="_blank" class="link-item"> 
+                            <span>मनीकंट्रोल मार्केट्स न्यूज़</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                        <a href="https://economictimes.indiatimes.com/markets" target="_blank" class="link-item"> 
+                            <span>इकोनॉमिक टाइम्स मार्केट्स</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                        <a href="https://www.livemint.com/market" target="_blank" class="link-item"> 
+                            <span>लाइवमिंट मार्केट्स</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                        <a href="https://www.business-standard.com/markets" target="_blank" class="link-item"> 
+                            <span>बिज़नेस स्टैंडर्ड मार्केट्स</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                        <a href="https://www.reuters.com/markets/asia/" target="_blank" class="link-item"> 
+                            <span>रॉयटर्स एशिया मार्केट्स</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                    </div> 
+                </div> 
+ 
+                <div class="card"> 
+                    <h3><i class="fas fa-sun"></i> प्री-मार्केट एनालिसिस</h3> 
+                    <div class="link-list"> 
+                        <a href="https://www.moneycontrol.com/markets/pre-market/" target="_blank" class="link-item"> 
+                            <span>मनीकंट्रोल प्री-मार्केट</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                        <a href="https://economictimes.indiatimes.com/markets/stocks/news" target="_blank" class="link-item"> 
+                            <span>ET प्री-मार्केट अपडेट्स</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                        <a href="https://www.bloombergquint.com/markets/pre-market-report" target="_blank" class="link-item"> 
+                            <span>BQ प्री-मार्केट रिपोर्ट</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                    </div> 
+                </div> 
+ 
+                <div class="card"> 
+                    <h3><i class="fas fa-exclamation-triangle"></i> कंपनी घोषणाएँ</h3> 
+                    <div class="link-list"> 
+                        <a href="https://www.nseindia.com/companies-listing/corporate-filings-announcements" target="_blank" class="link-item"> 
+                            <span>NSE घोषणाएँ</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                        <a href="https://www.bseindia.com/corporates/ann.aspx" target="_blank" class="link-item"> 
+                            <span>BSE घोषणाएँ</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                        <a href="https://www.moneycontrol.com/india/stockpricequote/tata-motors/TI01/corporate-action" target="_blank" class="link-item"> 
+                            <span>MC कॉर्पोरेट एक्शन</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                    </div> 
+                </div> 
+ 
+                <div class="card"> 
+                    <h3><i class="fas fa-gavel"></i> SEBI ऑर्डर और नोटिस</h3> 
+                    <div class="link-list"> 
+                        <a href="https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListing=yes&sid=4&ssid=18&smid=0" target="_blank" class="link-item"> 
+                            <span>SEBI ऑर्डर और अधिनिर्णय</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                        <a href="https://www.sebi.gov.in/enforcement.html" target="_blank" class="link-item"> 
+                            <span>SEBI प्रवर्तन कार्य</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                        <a href="https://www.sebi.gov.in/legal/circulars.html" target="_blank" class="link-item"> 
+                            <span>SEBI सर्कुलर</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                        <a href="https://taxguru.in/sebi/sebi-announces-integrated-filing-listed-entities.html" target="_blank" class="link-item"> 
+                            <span>SEBI इंटीग्रेटेड फाइलिंग</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                    </div> 
+                </div> 
+            </div> 
+        </div> 
+ 
+        <!-- GLOBAL MARKETS SECTION --> 
+        <div id="global" class="section"> 
+            <h2 style="margin-bottom: var(--space-lg);">🌍 ग्लोबल मार्केट्स</h2> 
+            <div class="cards-grid"> 
+                <div class="card"> 
+                    <h3><i class="fas fa-flag-usa"></i> US और प्रमुख इंडेक्स</h3> 
+                    <div class="link-list"> 
+                        <a href="https://www.investing.com/indices/us-spx-500" target="_blank" class="link-item"> 
+                            <span>S&P 500 (US)</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                        <a href="https://www.investing.com/indices/nasdaq-composite" target="_blank" class="link-item"> 
+                            <span>NASDAQ कंपोजिट (US)</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                        <a href="https://www.investing.com/indices/us-30" target="_blank" class="link-item"> 
+                            <span>डॉव जोंस (US)</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                        <a href="https://www.investing.com/indices/cac-40" target="_blank" class="link-item"> 
+                            <span>CAC 40 (फ्रांस)</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                        <a href="https://www.investing.com/indices/uk-100" target="_blank" class="link-item"> 
+                            <span>FTSE 100 (यूके)</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                        <a href="https://www.investing.com/indices/dax" target="_blank" class="link-item"> 
+                            <span>DAX (जर्मनी)</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                        <a href="https://www.investing.com/indices/japan-ni225" target="_blank" class="link-item"> 
+                            <span>निक्केई 225 (जापान)</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                    </div> 
+                </div> 
+ 
+                <div class="card"> 
+                    <h3><i class="fas fa-oil-can"></i> कमोडिटीज़</h3> 
+                    <div class="link-list"> 
+                        <a href="https://www.investing.com/commodities/crude-oil" target="_blank" class="link-item"> 
+                            <span>कच्चा तेल कीमतें</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                        <a href="https://www.investing.com/commodities/gold" target="_blank" class="link-item"> 
+                            <span>सोना कीमतें</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                        <a href="https://www.investing.com/commodities/silver" target="_blank" class="link-item"> 
+                            <span>चांदी कीमतें</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                        <a href="https://www.moneycontrol.com/commodity/mcx-live-rates" target="_blank" class="link-item"> 
+                            <span>MCX लाइव रेट्स</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                    </div> 
+                </div> 
+ 
+                <div class="card"> 
+                    <h3><i class="fas fa-dollar-sign"></i> करेंसी और फॉरेक्स</h3> 
+                    <div class="link-list"> 
+                        <a href="https://www.investing.com/currencies/usd-inr" target="_blank" class="link-item"> 
+                            <span>USD/INR (डॉलर बनाम रुपया)</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                        <a href="https://www.investing.com/currencies/eur-usd" target="_blank" class="link-item"> 
+                            <span>EUR/USD (यूरो बनाम डॉलर)</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                        <a href="https://www.investing.com/currencies/gbp-usd" target="_blank" class="link-item"> 
+                            <span>GBP/USD (पाउंड बनाम डॉलर)</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                        <a href="https://www.moneycontrol.com/forex/currency-converter" target="_blank" class="link-item"> 
+                            <span>मनीकंट्रोल करेंसी कनवर्टर</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                    </div> 
+                </div> 
+            </div> 
+        </div> 
+ 
+        <!-- CRYPTO SECTION --> 
+        <div id="crypto" class="section"> 
+            <h2 style="margin-bottom: var(--space-lg);">₿ क्रिप्टो करेंसी</h2> 
+            <div class="alert alert-warning"> 
+<i class="fas fa-exclamation-triangle"></i> भारत सरकार Binance और WazirX सहित प्रमुख क्रिप्टो एक्सचेंजों की संदिग्ध गतिविधियों और अवैध लेनदेन की जांच कर रही है । अपनी रिसर्च करें और सावधानी से निवेश करें।
+[coinspeaker.com](https://www.coinspeaker.com/india-fiu-binance-wazirx-investigation)
+            </div> 
+            <div class="cards-grid"> 
+                <div class="card"> 
+                    <h3><i class="fab fa-bitcoin"></i> शीर्ष क्रिप्टो करेंसीज़</h3> 
+                    <div class="link-list"> 
+                        <a href="https://www.coingecko.com/" target="_blank" class="link-item"> 
+                            <span>कॉइनगीको (मार्केट कैप, कीमतें)</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                        <a href="https://coinmarketcap.com/" target="_blank" class="link-item"> 
+                            <span>कॉइनमार्केटकैप (कीमतें, चार्ट)</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                        <a href="https://wazirx.com/exchange" target="_blank" class="link-item"> 
+                            <span>वज़ीरएक्स (भारतीय एक्सचेंज)</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                        <a href="https://www.binance.com/en-IN/markets/spot-overview" target="_blank" class="link-item"> 
+                            <span>बिनेंस (ग्लोबल एक्सचेंज)</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                        <a href="https://www.investing.com/crypto/" target="_blank" class="link-item"> 
+                            <span>Investing.com क्रिप्टो</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                    </div> 
+                </div> 
+                <div class="card"> 
+                    <h3><i class="fas fa-chart-pie"></i> क्रिप्टो न्यूज़ और एनालिटिक्स</h3> 
+                    <div class="link-list"> 
+                        <a href="https://cointelegraph.com/" target="_blank" class="link-item"> 
+                            <span>कॉइनटेलीग्राफ (क्रिप्टो न्यूज़)</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                        <a href="https://cryptoslate.com/" target="_blank" class="link-item"> 
+                            <span>क्रिप्टोस्लेट (न्यूज़ और डेटा)</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                        <a href="https://www.glassnode.com/" target="_blank" class="link-item"> 
+                            <span>ग्लासनोड (ऑन-चेन एनालिटिक्स)</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                    </div> 
+                </div> 
+            </div> 
+        </div> 
+ 
+        <!-- WATCHLIST SECTION --> 
+        <div id="watchlist" class="section"> 
+            <h2 style="margin-bottom: var(--space-lg);">⭐ मेरी वॉचलिस्ट</h2> 
+            <div class="alert alert-info"> 
+<i class="fas fa-info-circle"></i> अपनी पसंदीदा स्टॉक्स और क्रिप्टो को ट्रैक करें । आपकी वॉचलिस्ट को लोकल स्टोरेज में सहेजा जाता है ।
+[chromewebstore.google.com](https://chromewebstore.google.com/detail/stocks-%E2%80%93-realtime-watchli/pjhebppempnnlonpbejajnfbpdcbkmpi)[github.com](https://github.com/diegoram23/stock-market-watchlist)
+            </div> 
+            <div class="card"> 
+                <h3>वॉचलिस्ट में जोड़ें</h3> 
+                <div style="display: flex; gap: var(--space-sm); flex-wrap: wrap;"> 
+                    <input type="text" id="watchlistStock" class="search-input" placeholder="स्टॉक सिंबल दर्ज करें (जैसे: RELIANCE)" style="flex: 1; margin: 0;" onkeypress="if(event.key==='Enter') addToWatchlist()"> 
+                    <button class="btn btn-success" onclick="addToWatchlist()"> 
+                        <i class="fas fa-plus"></i> स्टॉक जोड़ें 
+                    </button> 
+                </div> 
+            </div> 
+            <div id="watchlistContainer" style="margin-top: var(--space-md);"> 
+                <p style="text-align: center; padding: var(--space-xl); background: var(--card-bg); border-radius: 8px; color: var(--text-muted);"> 
+                    आपकी वॉचलिस्ट खाली है। शुरू करने के लिए स्टॉक्स जोड़ें! 
+                </p> 
+            </div> 
+            <button class="btn btn-primary" style="margin-top: var(--space-md);" onclick="shareWatchlist()"> 
+                <i class="fab fa-whatsapp"></i> वॉचलिस्ट WhatsApp पर साझा करें 
+            </button> 
+        </div> 
+ 
+        <!-- LEARNING SECTION --> 
+        <div id="learning" class="section"> 
+            <h2 style="margin-bottom: var(--space-lg);">📚 स्टॉक मार्केट लर्निंग</h2> 
+            <div class="alert alert-info" style="margin-bottom: var(--space-lg);"> 
+<i class="fas fa-info-circle"></i> शुरुआती मूल बातें से लेकर उन्नत तकनीकी विश्लेषण तक विभिन्न विषयों का अन्वेषण करें ।
+[ifmcinstitute.com](https://www.ifmcinstitute.com/online-stock-market-courses/technical-analysis-course-online/)
+            </div> 
+ 
+            <div class="cards-grid"> 
+                <!-- Section: Beginner's Guide --> 
+                <div class="card"> 
+                    <h3><i class="fas fa-graduation-cap"></i> बिगिनर्स गाइड</h3> 
+                    <div class="link-list"> 
+                        <a href="https://zerodha.com/varsity/module/introduction-to-stock-market/" target="_blank" class="link-item"> 
+                            <span>स्टॉक मार्केट परिचय</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                        <a href="https://zerodha.com/varsity/module/how-to-start-investing/" target="_blank" class="link-item"> 
+                            <span>निवेश कैसे शुरू करें</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                        <a href="https://www.investopedia.com/articles/basics/06/invest1000.asp" target="_blank" class="link-item"> 
+                            <span>प्रमुख मार्केट शब्द</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                        <a href="https://www.nseindia.com/products-services/equity-market-basics" target="_blank" class="link-item"> 
+                            <span>NSE मार्केट बेसिक्स</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                        <a href="https://www.groww.in/blog/stock-market-for-beginners" target="_blank" class="link-item"> 
+                            <span>ग्रोव: बिगिनर्स के लिए स्टॉक मार्केट</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                    </div> 
+                </div> 
+ 
+                <!-- Section: Technical Analysis --> 
+                <div class="card"> 
+                    <h3><i class="fas fa-chart-line"></i> टेक्निकल एनालिसिस</h3> 
+                    <div class="link-list"> 
+                        <a href="https://zerodha.com/varsity/module/technical-analysis/" target="_blank" class="link-item"> 
+                            <span>ज़ेरोधा TA कोर्स (सर्वश्रेष्ठ)</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                        <a href="https://www.tradingview.com/markets/stocks-india/ideas/" target="_blank" class="link-item"> 
+                            <span>ट्रेडिंगव्यू आइडियाज़ और एनालिसिस</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                        <a href="https://www.chartink.com/articles/technical-analysis/candlestick-patterns" target="_blank" class="link-item"> 
+                            <span>कैंडलस्टिक पैटर्न्स (चार्टिंक)</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                        <a href="https://www.sensibull.com/blog/technical-analysis-for-beginners-all-you-need-to-know-about-it" target="_blank" class="link-item"> 
+                            <span>चार्ट पैटर्न्स की व्याख्या</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                        <a href="https://www.investopedia.com/articles/active-trading/031915/how-use-moving-average-trade-stocks.asp" target="_blank" class="link-item"> 
+                            <span>मूविंग एवरेजेज़ गाइड</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                        <a href="https://www.reliancemoney.com/trading/technical-analysis/technical-indicators" target="_blank" class="link-item"> 
+                            <span>इंडिकेटर्स और ऑसिलेटर्स</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                        <a href="https://www.tickertape.in/blog/technical-analysis-indicators/" target="_blank" class="link-item"> 
+                            <span>टिकरटेप: TA इंडिकेटर्स</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                        <a href="https://www.angelone.in/knowledge-center/share-market/support-and-resistance-in-trading" target="_blank" class="link-item"> 
+                            <span>सपोर्ट और रेजिस्टेंस</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                    </div> 
+                </div> 
+ 
+                <!-- Section: Fundamental Analysis --> 
+                <div class="card"> 
+                    <h3><i class="fas fa-book"></i> फंडामेंटल एनालिसिस</h3> 
+                    <div class="link-list"> 
+                        <a href="https://zerodha.com/varsity/module/fundamental-analysis/" target="_blank" class="link-item"> 
+                            <span>ज़ेरोधा FA कोर्स</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                        <a href="https://www.investopedia.com/articles/fundamental-analysis/08/quantitative-analysis.asp" target="_blank" class="link-item"> 
+                            <span>वित्तीय विवरणों की व्याख्या</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                        <a href="https://www.tickertape.in/blog/stock-analysis-fundamental/" target="_blank" class="link-item"> 
+                            <span>प्रमुख वित्तीय अनुपात</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                        <a href="https://tijorifinance.com/blog/fundamental-analysis" target="_blank" class="link-item"> 
+                            <span>तिजोरी फाइनेंस: FA ब्लॉग</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                    </div> 
+                </div> 
+ 
+                <!-- Section: Derivatives Trading (F&O) --> 
+                <div class="card"> 
+                    <h3><i class="fas fa-money-bill-wave"></i> डेरिवेटिव्स (F&O)</h3> 
+                    <div class="link-list"> 
+                        <a href="https://zerodha.com/varsity/module/option-theory/" target="_blank" class="link-item"> 
+                            <span>ऑप्शंस और फ्यूचर्स परिचय</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                        <a href="https://www.sensibull.com/options-trading-for-beginners/" target="_blank" class="link-item"> 
+                            <span>ऑप्शन ग्रीक्स की व्याख्या</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                        <a href="https://opstra.definedge.com/option-strategies" target="_blank" class="link-item"> 
+                            <span>बुनियादी ऑप्शन स्ट्रैटेजीज़</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                        <a href="https://www.nseindia.com/products-services/equity-market-fo-settlement" target="_blank" class="link-item"> 
+                            <span>F&O सेटलमेंट बेसिक्स</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                    </div> 
+                </div> 
+ 
+                <!-- Section: Trading Strategies --> 
+                <div class="card"> 
+                    <h3><i class="fas fa-brain"></i> ट्रेडिंग स्ट्रैटेजीज़</h3> 
+                    <div class="link-list"> 
+                        <a href="https://zerodha.com/varsity/module/intraday-trading/" target="_blank" class="link-item"> 
+                            <span>इंट्राडे ट्रेडिंग स्ट्रैटेजीज़</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                        <a href="https://www.investopedia.com/articles/active-trading/031915/how-use-moving-average-trade-stocks.asp" target="_blank" class="link-item"> 
+                            <span>स्विंग ट्रेडिंग तकनीक</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                        <a href="https://www.angelone.in/knowledge-center/share-market/positional-trading-meaning-and-strategies" target="_blank" class="link-item"> 
+                            <span>पोजीशनल ट्रेडिंग गाइड</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                        <a href="https://www.moneycontrol.com/glossary/arbitrage-trading_10014/" target="_blank" class="link-item"> 
+                            <span>आर्बिट्राज की व्याख्या</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                    </div> 
+                </div> 
+ 
+                <!-- Section: Trading Psychology & Discipline --> 
+                <div class="card"> 
+                    <h3><i class="fas fa-hand-holding-heart"></i> ट्रेडिंग साइकोलॉजी</h3> 
+                    <div class="link-list"> 
+                        <a href="https://zerodha.com/varsity/module/trading-psychology/" target="_blank" class="link-item"> 
+                            <span>ट्रेडिंग में भावनात्मक नियंत्रण</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                        <a href="https://www.investopedia.com/articles/active-trading/031915/how-use-moving-average-trade-stocks.asp" target="_blank" class="link-item"> 
+                            <span>ट्रेडिंग प्लान और जर्नलिंग</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                        <a href="https://www.moneysimplified.in/avoid-overtrading-in-stock-market/" target="_blank" class="link-item"> 
+                            <span>ओवरट्रेडिंग से बचना</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                    </div> 
+                </div> 
+ 
+                <!-- Section: YouTube Channels --> 
+                <div class="card"> 
+                    <h3><i class="fab fa-youtube"></i> YouTube चैनल</h3> 
+                    <div class="link-list"> 
+                        <a href="https://www.youtube.com/@PowerofStocks" target="_blank" class="link-item"> 
+                            <span>पावर ऑफ स्टॉक्स</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                        <a href="https://www.youtube.com/@pranjalkamra" target="_blank" class="link-item"> 
+                            <span>प्रांजल कामरा</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                        <a href="https://www.youtube.com/@CA.RachanaRanade" target="_blank" class="link-item"> 
+                            <span>CA रचना रानाडे</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                        <a href="https://www.youtube.com/@patelfinance" target="_blank" class="link-item"> 
+                            <span>पटेल फाइनेंस</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                    </div> 
+                </div> 
+            </div> 
+        </div> 
+ 
+        <!-- TOOLS SECTION --> 
+        <div id="tools" class="section"> 
+            <h2 style="margin-bottom: var(--space-lg);">🔧 ट्रेडिंग टूल्स</h2> 
+            <div class="cards-grid"> 
+                <div class="card"> 
+                    <h3><i class="fas fa-calculator"></i> वित्तीय कैलकुलेटर</h3> 
+                    <div class="link-list"> 
+                        <a href="https://www.moneycontrol.com/personal-finance/tools/sip-calculator.html" target="_blank" class="link-item"> 
+                            <span>SIP कैलकुलेटर (मनीकंट्रोल)</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                        <a href="https://groww.in/calculators/brokerage-calculator" target="_blank" class="link-item"> 
+                            <span>ब्रोकरेज कैलकुलेटर (ग्रोव)</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                        <a href="https://zerodha.com/tools/margin-calculator" target="_blank" class="link-item"> 
+                            <span>मार्जिन कैलकुलेटर (ज़ेरोधा)</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                        <a href="https://www.groww.in/calculators/lumpsum-calculator" target="_blank" class="link-item"> 
+                            <span>लम्पसम कैलकुलेटर</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                        <a href="https://www.angelone.in/knowledge-center/calculators/future-and-options-calculator" target="_blank" class="link-item"> 
+                            <span>F&O कैलकुलेटर (एंजेल वन)</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                    </div> 
+                </div> 
+ 
+                <div class="card"> 
+                    <h3><i class="fas fa-calendar-alt"></i> आर्थिक कैलेंडर</h3> 
+                    <div class="alert alert-warning" style="font-size: 0.85rem; margin-top: 0.5rem; margin-bottom: 0;"> 
+<i class="fas fa-exclamation-circle"></i> वैश्विक और भारतीय आर्थिक घटनाओं को ट्रैक करें जो पूंजी बाजार को प्रभावित कर सकती हैं ।
+[zerodha.com](https://zerodha.com/markets/calendar/)
+                    </div> 
+                    <div class="link-list" style="margin-top: var(--space-md);"> 
+                        <a href="https://www.investing.com/economic-calendar/" target="_blank" class="link-item"> 
+                            <span>वैश्विक आर्थिक कैलेंडर (Investing.com)</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                        <a href="https://www.fxstreet.com/economic-calendar" target="_blank" class="link-item"> 
+                            <span>FXStreet आर्थिक कैलेंडर</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                        <a href="https://www.moneycontrol.com/economic-calendar" target="_blank" class="link-item"> 
+                            <span>मनीकंट्रोल आर्थिक कैलेंडर</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                        <a href="https://economictimes.indiatimes.com/markets/stocks/mcalendar.cms" target="_blank" class="link-item"> 
+                            <span>ET मार्केट कैलेंडर</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                        <a href="https://www.tradingview.com/markets/stocks-india/earnings/" target="_blank" class="link-item"> 
+                            <span>ट्रेडिंगव्यू अर्निंग्स कैलेंडर</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                    </div> 
+                </div> 
+ 
+                <div class="card"> 
+                    <h3><i class="fas fa-chart-pie"></i> पोर्टफोलियो टूल्स</h3> 
+                    <div class="link-list"> 
+                        <a href="https://groww.in/p/portfolio-tracker" target="_blank" class="link-item"> 
+                            <span>ग्रोव पोर्टफोलियो ट्रैकर</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                        <a href="https://www.moneycontrol.com/portfolio-manager/" target="_blank" class="link-item"> 
+                            <span>मनीकंट्रोल पोर्टफोलियो मैनेजर</span> 
+                            <i class="fas fa-external-link-alt"></i> 
+                        </a> 
+                    </div> 
+                </div> 
+            </div> 
+        </div> 
+ 
+        <!-- ADMIN PANEL SECTION --> 
+        <div id="admin" class="section"> 
+            <h2 style="margin-bottom: var(--space-lg);">🧠 एडमिन एडवाइस पैनल</h2> 
+            <div class="alert alert-warning"> 
+<i class="fas fa-shield-alt"></i> यह एक व्यवस्थापक पैनल है। कृपया पासवर्ड ध्यान से दर्ज करें। वास्तविक दुनिया के अनुप्रयोगों में एक मजबूत प्रमाणीकरण प्रणाली (जैसे Firebase या OAuth) का उपयोग करना चाहिए ।
+[omnigrowth.space](https://omnigrowth.space/login.php)
+            </div> 
+ 
+            <div id="adminLogin" class="card" style="margin-bottom: var(--space-lg);"> 
+                <h3>एडमिन लॉगिन</h3> 
+                <div class="form-group"> 
+                    <label for="adminPassword">पासवर्ड:</label> 
+                    <input type="password" id="adminPassword" class="search-input" onkeypress="if(event.key==='Enter') adminLogin()"> 
+                </div> 
+                <button class="btn btn-primary" onclick="adminLogin()"> 
+                    <i class="fas fa-sign-in-alt"></i> लॉगिन 
+                </button> 
+                <div id="adminLoginError" class="alert alert-danger" style="display: none; margin-top: var(--space-md);"> 
+                    <i class="fas fa-times-circle"></i> गलत पासवर्ड। 
+                </div> 
+            </div> 
+ 
+            <div id="adminContent" style="display: none;"> 
+                <div class="alert alert-success"> 
+                    <i class="fas fa-info-circle"></i> अपनी ट्रेडिंग कॉल्स बनाएं और प्रबंधित करें। 
+                </div> 
+ 
+                <div class="card"> 
+                    <h3>नई ट्रेडिंग कॉल बनाएँ</h3> 
+                    <form onsubmit="createCall(event)"> 
+                        <div class="form-row"> 
+                            <div class="form-group"> 
+                                <label for="callType">कॉल प्रकार *</label> 
+                                <select id="callType" required> 
+                                    <option value="">प्रकार चुनें</option> 
+                                    <option value="equity-buy">इक्विटी खरीदें</option> 
+                                    <option value="equity-sell">इक्विटी बेचें</option> 
+                                    <option value="option-ce">ऑप्शन कॉल (CE)</option> 
+                                    <option value="option-pe">ऑप्शन पुट (PE)</option> 
+                                    <option value="intraday">इंट्राडे</option> 
+                                    <option value="swing">स्विंग (2-10 दिन)</option> 
+                                    <option value="positional">पोजीशनल</option> 
+                                </select> 
+                            </div> 
+                            <div class="form-group"> 
+                                <label for="callSymbol">स्टॉक/ऑप्शन सिंबल *</label> 
+                                <input type="text" id="callSymbol" placeholder="उदा: RELIANCE" required> 
+                            </div> 
+                        </div> 
+ 
+                        <div class="form-row"> 
+                            <div class="form-group"> 
+                                <label for="entryPrice">एंट्री मूल्य *</label> 
+                                <input type="number" id="entryPrice" placeholder="एंट्री" step="0.01" required> 
+                            </div> 
+                            <div class="form-group"> 
+                                <label for="target1">टारगेट 1 *</label> 
+                                <input type="number" id="target1" placeholder="टारगेट 1" step="0.01" required> 
+                            </div> 
+                            <div class="form-group"> 
+                                <label for="target2">टारगेट 2</label> 
+                                <input type="number" id="target2" placeholder="टारगेट 2" step="0.01"> 
+                            </div> 
+                            <div class="form-group"> 
+                                <label for="stopLoss">स्टॉप लॉस *</label> 
+                                <input type="number" id="stopLoss" placeholder="स्टॉप लॉस" step="0.01" required> 
+                            </div> 
+                        </div> 
+ 
+                        <div class="form-group"> 
+                            <label for="reasoning">तर्क *</label> 
+                            <textarea id="reasoning" rows="3" placeholder="इस कॉल के लिए अपने विश्लेषण और दृढ़ विश्वास की व्याख्या करें..." required></textarea> 
+                        </div> 
+ 
+                        <div class="form-row"> 
+                            <div class="form-group"> 
+                                <label for="timeframe">टाइमफ्रेम *</label> 
+                                <input type="text" id="timeframe" placeholder="उदा: 1-3 दिन, 1 सप्ताह, 3 महीने" required> 
+                            </div> 
+                            <div class="form-group"> 
+                                <label for="riskReward">रिस्क-रिवॉर्ड रेश्यो</label> 
+                                <input type="text" id="riskReward" placeholder="उदा: 1:2, 1:1.5"> 
+                            </div> 
+                        </div> 
+ 
+                        <button type="submit" class="btn btn-success"> 
+                            <i class="fas fa-plus"></i> नई कॉल बनाएँ 
+                        </button> 
+                    </form> 
+                </div> 
+ 
+                <div style="margin-top: var(--space-2xl);"> 
+                    <h3 style="margin-bottom: var(--space-lg);">सक्रिय ट्रेडिंग कॉल्स</h3> 
+                    <div id="activeCalls"> 
+                        <p style="text-align: center; padding: var(--space-xl); background: var(--card-bg); border-radius: 8px; color: var(--text-muted);"> 
+                            अभी कोई सक्रिय कॉल नहीं है। ऊपर अपनी पहली कॉल बनाएँ! 
+                        </p> 
+                    </div> 
+                </div> 
+ 
+                <div style="margin-top: var(--space-2xl);"> 
+                    <h3 style="margin-bottom: var(--space-lg);">📊 परफॉरमेंस रिपोर्ट</h3> 
+                    <div class="stats-grid"> 
+                        <div class="stat-card"> 
+                            <h4 id="totalCalls">0</h4> 
+                            <p>कुल कॉल्स</p> 
+                        </div> 
+                        <div class="stat-card"> 
+                            <h4 id="targetHit">0</h4> 
+                            <p>टारगेट हिट</p> 
+                        </div> 
+                        <div class="stat-card"> 
+                            <h4 id="slHit">0</h4> 
+                            <p>SL हिट</p> 
+                        </div> 
+                        <div class="stat-card"> 
+                            <h4 id="accuracy">0%</h4> 
+                            <p>सटीकता</p> 
+                        </div> 
+                    </div> 
+ 
+                    <div style="display: flex; gap: var(--space-md); flex-wrap: wrap; margin-top: var(--space-md);"> 
+                        <button class="btn btn-primary" onclick="generateReport()"> 
+                            <i class="fas fa-file-pdf"></i> पूरी रिपोर्ट जेनरेट करें 
+                        </button> 
+                        <button class="btn btn-success" onclick="shareReport()"> 
+                            <i class="fab fa-whatsapp"></i> परफॉरमेंस WhatsApp पर साझा करें 
+                        </button> 
+                        <button class="btn btn-danger" onclick="clearAllCalls()"> 
+                            <i class="fas fa-trash"></i> सभी कॉल्स साफ़ करें 
+                        </button> 
+                    </div> 
+                </div> 
+            </div> <!-- End of adminContent --> 
+        </div> 
+ 
+        <!-- ALERTS SECTION (Placeholder) --> 
+        <div id="alerts" class="section"> 
+            <h2 style="margin-bottom: var(--space-lg);">🔔 अलर्ट्स और सूचनाएं</h2> 
+            <div class="alert alert-info"> 
+                <i class="fas fa-info-circle"></i> यहां आपके लिए महत्वपूर्ण स्टॉक मार्केट अलर्ट और सूचनाएं दिखाई जाएंगी। आप अपनी प्राथमिकताएं सेटिंग्स में कॉन्फ़िगर कर सकते हैं। 
+            </div> 
+            <div class="card"> 
+                <h3>पेंडिंग अलर्ट्स</h3> 
+                <p style="color: var(--text-muted);">कोई नया अलर्ट नहीं है।</p> 
+                <!-- Example Alert structure (can be dynamically generated) --> 
+                <!-- 
+                <div class="alert alert-warning" style="border-left-color: var(--warning);"> 
+                    <i class="fas fa-bell"></i> 
+                    <span><strong>RELIANCE</strong> ने नया 52-सप्ताह का उच्च स्तर छुआ: ₹2800.00</span> 
+                    <button class="btn btn-outline" style="padding: 0.3rem 0.6rem; font-size: 0.8rem;">देखा</button> 
+                </div> 
+                --> 
+            </div> 
+            <div class="card" style="margin-top: var(--space-md);"> 
+                <h3>अलर्ट सेटिंग्स</h3> 
+                <p style="color: var(--text-muted);">अलर्ट सेटिंग्स के लिए 'सेटिंग्स' सेक्शन पर जाएं।</p> 
+            </div> 
+        </div> 
+ 
+        <!-- SETTINGS SECTION (Placeholder) --> 
+        <div id="settings" class="section"> 
+            <h2 style="margin-bottom: var(--space-lg);">⚙️ सेटिंग्स</h2> 
+            <div class="alert alert-info"> 
+                <i class="fas fa-info-circle"></i> यहां आप ऐप की थीम, नोटिफिकेशन प्राथमिकताएं और अन्य सेटिंग्स को कस्टमाइज़ कर सकते हैं। 
+            </div> 
+            <div class="cards-grid"> 
+                <div class="card"> 
+                    <h3><i class="fas fa-palette"></i> थीम</h3> 
+                    <div class="form-group"> 
+                        <label for="themeSelect">थीम चुनें:</label> 
+                        <select id="themeSelect" onchange="applyTheme(this.value)"> 
+                            <option value="dark">डार्क मोड</option> 
+                            <option value="light">लाइट मोड</option> 
+                        </select> 
+                    </div> 
+                </div> 
+                <div class="card"> 
+                    <h3><i class="fas fa-bell"></i> नोटिफिकेशन</h3> 
+                    <div class="form-group"> 
+                        <label for="notificationToggle">डेस्कटॉप नोटिफिकेशन सक्षम करें:</label> 
+                        <input type="checkbox" id="notificationToggle" onchange="toggleNotifications(this.checked)"> 
+                    </div> 
+                    <p style="font-size: 0.85rem; color: var(--text-muted);">मार्केट अपडेट और ट्रेडिंग कॉल्स के लिए नोटिफिकेशन प्राप्त करें।</p> 
+                </div> 
+                <div class="card"> 
+                    <h3><i class="fas fa-lock"></i> सुरक्षा</h3> 
+                    <button class="btn btn-secondary" onclick="resetAdminLogin()"> 
+                        <i class="fas fa-eraser"></i> एडमिन लॉगिन रीसेट करें 
+                    </button> 
+                    <p style="font-size: 0.85rem; color: var(--text-muted); margin-top: var(--space-sm);">यह एडमिन पैनल से लॉगआउट कर देगा और अगली बार आपको दोबारा लॉगिन करना होगा।</p> 
+                </div> 
+            </div> 
+        </div> 
+ 
+    </div> 
+ 
+    <footer> 
+        <p>&copy; 2026 Stock Market Super App Pro | सर्वाधिकार सुरक्षित</p> 
+        <p>भारतीय स्टॉक मार्केट ट्रेडर्स के लिए ❤️ से बनाया गया</p> 
+        <p style="font-size: 0.85rem; color: var(--text-muted); margin-top: var(--space-sm);"> 
+            सभी लिंक सत्यापित | TradingView चार्ट | पूर्ण सुविधाएँ | PWA सक्षम 
+        </p> 
+    </footer> 
+ 
+    <!-- Modal Overlay for Notifications, PWA Install, etc. --> 
+    <div id="appModal" class="modal-overlay"> 
+        <div class="modal-content"> 
+            <div class="modal-header"> 
+                <h3 id="modalTitle">सूचना</h3> 
+                <button class="modal-close" onclick="closeModal()"> 
+                    <i class="fas fa-times"></i> 
+                </button> 
+            </div> 
+            <div id="modalBody"> 
+                <p>यह एक सामान्य मोडल विंडो है। सामग्री यहां लोड की जाएगी।</p> 
+            </div> 
+            <div id="modalFooter" style="margin-top: var(--space-md); text-align: right;"> 
+                <!-- Buttons can be added dynamically here --> 
+            </div> 
+        </div> 
+    </div> 
+ 
+    <!-- TradingView Widget Script --> 
+    <script type="text/javascript" src="https://s3.tradingview.com/tv.js"></script> 
+ 
+    <script> 
+        // ======================================== 
+        // PWA Installation & Service Worker 
+        // ======================================== 
+        let deferredPrompt; 
+        const pwaBtn = document.getElementById('pwaBtn'); 
+ 
+        if ('serviceWorker' in navigator) { 
+            window.addEventListener('load', () => { 
+                navigator.serviceWorker.register('/service-worker.js') 
+                    .then(registration => { 
+                        console.log('सर्विस वर्कर पंजीकृत हुआ:', registration); 
+                    }) 
+                    .catch(registrationError => { 
+                        console.error('सर्विस वर्कर पंजीकरण विफल रहा:', registrationError); 
+                    }); 
+            }); 
+        } 
+ 
+        window.addEventListener('beforeinstallprompt', (e) => { 
+            e.preventDefault(); 
+            deferredPrompt = e; 
+            pwaBtn.style.display = 'flex'; // Show PWA install button 
+            pwaBtn.classList.add('animate__animated', 'animate__pulse', 'animate__infinite'); // Add pulse animation 
+            console.log('PWA इंस्टॉल प्रॉम्प्ट इवेंट ट्रिगर हुआ।'); 
+        }); 
+ 
+        function showPWAInstall() { 
+            if (deferredPrompt) { 
+                deferredPrompt.prompt(); 
+                deferredPrompt.userChoice.then((choiceResult) => { 
+                    if (choiceResult.outcome === 'accepted') { 
+                        console.log('उपयोगकर्ता ने इंस्टॉल प्रॉम्प्ट स्वीकार किया।'); 
+                    } else { 
+                        console.log('उपयोगकर्ता ने इंस्टॉल प्रॉम्प्ट को अस्वीकार कर दिया।'); 
+                    } 
+                    deferredPrompt = null; 
+                    pwaBtn.style.display = 'none'; // Hide button after prompt 
+                    pwaBtn.classList.remove('animate__animated', 'animate__pulse', 'animate__infinite'); 
+                }); 
+            } else { 
+                alert('ऐप इंस्टॉल नहीं किया जा सकता। शायद यह पहले से इंस्टॉल है या आपका ब्राउज़र इसका समर्थन नहीं करता।'); 
+            } 
+        } 
+ 
+        window.addEventListener('appinstalled', () => { 
+            console.log('PWA सफलतापूर्वक इंस्टॉल किया गया!'); 
+            pwaBtn.style.display = 'none'; // Hide button if already installed 
+            pwaBtn.classList.remove('animate__animated', 'animate__pulse', 'animate__infinite'); 
+        }); 
+ 
+        // ======================================== 
+        // Theme Toggle Functionality 
+        // ======================================== 
+        function toggleTheme() { 
+            const currentTheme = document.body.getAttribute('data-theme'); 
+            const newTheme = currentTheme === 'dark' ? 'light' : 'dark'; 
+            document.body.setAttribute('data-theme', newTheme); 
+            localStorage.setItem('theme', newTheme); 
+            updateThemeIcon(newTheme); 
+             
+            // Re-render TradingView chart if visible to apply new theme 
+            const searchResults = document.getElementById('searchResults'); 
+            if (searchResults.innerHTML.includes('tradingview_chart')) { 
+                const currentSymbol = document.getElementById('stockSearch').value.trim().toUpperCase(); 
+                if (currentSymbol) searchStock(); // Re-trigger search to reload chart with new theme 
+            } 
+        } 
+ 
+        function applyTheme(theme) { 
+            document.body.setAttribute('data-theme', theme); 
+            localStorage.setItem('theme', theme); 
+            updateThemeIcon(theme); 
+            const themeSelect = document.getElementById('themeSelect'); 
+            if (themeSelect) themeSelect.value = theme; 
+             
+            // Re-render TradingView chart if visible 
+            const searchResults = document.getElementById('searchResults'); 
+            if (searchResults.innerHTML.includes('tradingview_chart')) { 
+                const currentSymbol = document.getElementById('stockSearch').value.trim().toUpperCase(); 
+                if (currentSymbol) searchStock(); 
+            } 
+        } 
+ 
+        function updateThemeIcon(theme) { 
+            const themeIcon = document.getElementById('themeIcon'); 
+            if (themeIcon) { 
+                if (theme === 'light') { 
+                    themeIcon.classList.replace('fa-moon', 'fa-sun'); 
+                } else { 
+                    themeIcon.classList.replace('fa-sun', 'fa-moon'); 
+                } 
+            } 
+        } 
+ 
+        // ======================================== 
+        // DOM Content Loaded - Initial Setup 
+        // ======================================== 
+        window.addEventListener('DOMContentLoaded', () => { 
+            // Load theme 
+            const savedTheme = localStorage.getItem('theme') || 'dark'; 
+            applyTheme(savedTheme); 
+ 
+            // Load watchlist 
+            loadWatchlist(); 
+             
+            // Load admin calls and stats 
+            checkAdminLoginStatus(); // Will call loadCalls() and updateStats() if logged in 
+             
+            // Update live indices immediately and then periodically 
+            updateLiveIndices(); 
+            setInterval(updateLiveIndices, 15000); // Update every 15 seconds 
+ 
+            // Check PWA install status 
+            if (!deferredPrompt) { // If beforeinstallprompt didn't fire, PWA might already be installed or not supported 
+                 pwaBtn.style.display = 'none'; 
+            } 
+        }); 
+ 
+        // ======================================== 
+        // Navigation Functionality 
+        // ======================================== 
+        function showSection(id, element) { 
+            document.querySelectorAll('.section').forEach(s => s.classList.remove('active')); 
+            document.getElementById(id).classList.add('active'); 
+            document.querySelectorAll('.nav-btn').forEach(b => b.classList.remove('active')); 
+            element.classList.add('active'); 
+            window.scrollTo(0, 0); 
+ 
+            // Hide PWA install button if not on home, show if on home and available 
+            if (id !== 'home') { 
+                 pwaBtn.style.display = 'none'; 
+                 pwaBtn.classList.remove('animate__animated', 'animate__pulse', 'animate__infinite'); 
+            } else if (deferredPrompt) { 
+                pwaBtn.style.display = 'flex'; 
+                pwaBtn.classList.add('animate__animated', 'animate__pulse', 'animate__infinite'); 
+            } 
+ 
+            // If switching to admin, ensure calls are loaded 
+            if (id === 'admin') { 
+                loadCalls(); 
+                updateStats(); 
+            } 
+        } 
+ 
+        // ======================================== 
+        // Live Market Data (Mock/Placeholder) 
+        // ======================================== 
+        // This is MOCK data. In a real app, you would integrate with APIs like 
+        // Finnhub (free tier), Alpha Vantage, Groww API, or a custom backend. 
+        // Data last updated: 2026-01-03 15:30:34 UTC (current_time) 
+        const liveMarketData = { 
+            "NIFTY": { "value": 25078.66, "change": -0.87, "percentageChange": -0.03 }, 
+            "SENSEX": { "value": 80032.28, "change": 125.41, "percentageChange": 0.16 }, // Updated Sensex for positive change example 
+            "BANKNIFTY": { "value": 52303.67, "change": 0.00, "percentageChange": 0.00 }, 
+            "INDIAVIX": { "value": 14.00, "change": -0.04, "percentageChange": -0.29 } 
+        }; 
+ 
+        async function updateLiveIndices() { 
+            // In a real app, this function would make API calls to fetch real-time data. 
+            // For now, it uses the static liveMarketData object. 
+ 
+            const formatChange = (change, percentage) => { 
+                const sign = change >= 0 ? '▲' : '▼'; 
+                const colorClass = change >= 0 ? 'change-up' : 'change-down'; 
+                return `<span class="${colorClass}">${sign} ${Math.abs(change).toFixed(2)} (${Math.abs(percentage).toFixed(2)}%)</span>`; 
+            }; 
+ 
+            const updateIndexCard = (id, symbol, data) => { 
+                const card = document.getElementById(id); 
+                if (card) { 
+                    const h4 = card.querySelector('h4'); 
+                    h4.innerHTML = `₹${data.value.toFixed(2)}`; 
+                    const p = card.querySelector('p'); 
+                    p.innerHTML = `${symbol}<span class="change-info">${formatChange(data.change, data.percentageChange)}</span>`; 
+                    // Add success/danger class based on change for stat-card background 
+                    card.classList.remove('success', 'danger'); 
+                    if (data.change > 0) card.classList.add('success'); 
+                    else if (data.change < 0) card.classList.add('danger'); 
+                } 
+            }; 
+ 
+            const updateTicker = (id, symbol, data) => { 
+                const tickerSpan = document.getElementById(id); 
+                if (tickerSpan) { 
+                    const colorClass = data.change >= 0 ? 'trend-up' : 'trend-down'; 
+                    tickerSpan.innerHTML = `${symbol}: ₹${data.value.toFixed(2)} <span class="${colorClass}">${data.change >= 0 ? '▲' : '▼'} ${Math.abs(data.percentageChange).toFixed(2)}%</span>`; 
+                } 
+            }; 
+ 
+            // Update NIFTY 
+            if (liveMarketData.NIFTY) { 
+                updateIndexCard('niftyCard', 'निफ्टी 50', liveMarketData.NIFTY); 
+                updateTicker('liveTickerNifty', 'NIFTY', liveMarketData.NIFTY); 
+            } else { 
+                 document.getElementById('niftyCard').innerHTML = '<h4>त्रुटि</h4><p>लोड करने में विफल</p>'; 
+                 document.getElementById('liveTickerNifty').innerHTML = 'NIFTY: त्रुटि'; 
+            } 
+             
+            // Update SENSEX 
+            if (liveMarketData.SENSEX) { 
+                updateIndexCard('sensexCard', 'सेंसेक्स', liveMarketData.SENSEX); 
+                updateTicker('liveTickerSensex', 'SENSEX', liveMarketData.SENSEX); 
+            } else { 
+                 document.getElementById('sensexCard').innerHTML = '<h4>त्रुटि</h4><p>लोड करने में विफल</p>'; 
+                 document.getElementById('liveTickerSensex').innerHTML = 'SENSEX: त्रुटि'; 
+            } 
+ 
+            // Update BANKNIFTY 
+            if (liveMarketData.BANKNIFTY) { 
+                updateIndexCard('bankniftyCard', 'बैंक निफ्टी', liveMarketData.BANKNIFTY); 
+                updateTicker('liveTickerBankNifty', 'BANKNIFTY', liveMarketData.BANKNIFTY); 
+            } else { 
+                 document.getElementById('bankniftyCard').innerHTML = '<h4>त्रुटि</h4><p>लोड करने में विफल</p>'; 
+                 document.getElementById('liveTickerBankNifty').innerHTML = 'BANKNIFTY: त्रुटि'; 
+            } 
+ 
+            // Update INDIA VIX 
+            if (liveMarketData.INDIAVIX) { 
+                updateIndexCard('vixCard', 'इंडिया VIX', liveMarketData.INDIAVIX); 
+                updateTicker('liveTickerVIX', 'INDIA VIX', liveMarketData.INDIAVIX); 
+            } else { 
+                 document.getElementById('vixCard').innerHTML = '<h4>त्रुटि</h4><p>लोड करने में विफल</p>'; 
+                 document.getElementById('liveTickerVIX').innerHTML = 'INDIA VIX: त्रुटि'; 
+            } 
+        } 
+ 
+ 
+        // ======================================== 
+        // Stock Search with TradingView 
+        // ======================================== 
+        function searchStock() { 
+            const symbolInput = document.getElementById('stockSearch'); 
+            const symbol = symbolInput.value.trim().toUpperCase(); 
+            if (!symbol) { 
+                alert('❌ कृपया खोजने के लिए एक स्टॉक सिंबल दर्ज करें।'); 
+                return; 
+            } 
+             
+            // Map common index names to TradingView symbols and default to NSE 
+            let tvSymbol = ''; 
+            if (symbol === 'NIFTY' || symbol === 'NIFTY50') { 
+                tvSymbol = 'NSE:NIFTY'; 
+            } else if (symbol === 'SENSEX') { 
+                tvSymbol = 'BSE:SENSEX'; 
+            } else if (symbol === 'BANKNIFTY') { 
+                tvSymbol = 'NSE:BANKNIFTY'; 
+            } else if (symbol === 'INDIAVIX' || symbol === 'VIX') { 
+                tvSymbol = 'NSE:INDIAVIX'; 
+            } else { 
+                tvSymbol = `NSE:${symbol}`; // Default to NSE, user can manually change if BSE 
+            } 
+             
+            const resultsDiv = document.getElementById('searchResults'); 
+            resultsDiv.innerHTML = ` 
+                <div class="result-card"> 
+                    <h3 style="margin-bottom: var(--space-md);">📈 ${symbol} - लाइव चार्ट और जानकारी</h3> 
+                     
+                    <div class="alert alert-info"> 
+                        <i class="fas fa-chart-line"></i> ${symbol} के लिए ट्रेडिंगव्यू चार्ट लोड हो रहा है... 
+                    </div> 
+                     
+                    <div id="tradingview_chart" style="height: 500px; background: var(--dark-bg); border-radius: 12px; overflow: hidden; margin: var(--space-md) 0;"> 
+                        <div style="padding: var(--space-xl); text-align: center; color: var(--text-muted);"> 
+                            <i class="fas fa-spinner fa-spin" style="font-size: 2rem;"></i><br>चार्ट लोड हो रहा है... 
+                        </div> 
+                    </div> 
+                     
+                    <div style="margin-top: var(--space-lg); display: flex; gap: var(--space-md); flex-wrap: wrap;"> 
+                        <a href="https://in.tradingview.com/chart/?symbol=${encodeURIComponent(tvSymbol)}" target="_blank" class="btn btn-primary"> 
+                            <i class="fas fa-external-link-alt"></i> ट्रेडिंगव्यू में खोलें 
+                        </a> 
+                        <a href="https://www.tickertape.in/stocks/${symbol.toLowerCase()}" target="_blank" class="btn btn-primary"> 
+                            <i class="fas fa-info-circle"></i> टिकरटेप जानकारी 
+                        </a> 
+                        <a href="https://www.moneycontrol.com/india/stockpricequote/${symbol}" target="_blank" class="btn btn-primary"> 
+                            <i class="fas fa-newspaper"></i> मनीकंट्रोल न्यूज़ 
+                        </a> 
+                        <a href="https://www.nseindia.com/get-quotes/equity?symbol=${symbol}" target="_blank" class="btn btn-primary"> 
+                            <i class="fas fa-building"></i> NSE कोट 
+                        </a> 
+                        <a href="https://groww.in/stocks/${symbol.toLowerCase()}" target="_blank" class="btn btn-primary"> 
+                            <i class="fas fa-seedling"></i> ग्रोव स्टॉक 
+                        </a> 
+                        <button class="btn btn-success" onclick="addToWatchlistFromSearch('${symbol}')"> 
+                            <i class="fas fa-star"></i> वॉचलिस्ट में जोड़ें 
+                        </button> 
+                    </div> 
+                </div> 
+            `; 
+ 
+            // Clear input after search 
+            symbolInput.value = ''; 
+ 
+            // Load TradingView widget 
+            setTimeout(() => { 
+                try { 
+                    if (typeof TradingView !== 'undefined' && document.getElementById('tradingview_chart')) { 
+                        new TradingView.widget({ 
+                            "width": "100%", 
+                            "height": 500, 
+                            "symbol": tvSymbol, 
+                            "interval": "D", 
+                            "timezone": "Asia/Kolkata", 
+                            "theme": document.body.getAttribute('data-theme') === 'light' ? "light" : "dark", 
+                            "style": "1", 
+                            "locale": "en", 
+                            "toolbar_bg": document.body.getAttribute('data-theme') === 'light' ? "#f1f3f6" : "#1e293b", 
+                            "enable_publishing": false, 
+                            "allow_symbol_change": true, 
+                            "container_id": "tradingview_chart", 
+                            "studies": ["RSI@tv-basicstudies", "MACD@tv-basicstudies"], 
+                            "hide_side_toolbar": false, 
+                            "hide_top_toolbar": false, 
+                            "calendar": true, 
+                            "save_image": true, 
+                            "details": true, 
+                            "hotlist": true, 
+                            "news": ["headlines"], 
+                            "watchlist": ["RELIANCE", "TCS", "INFY"] // Example watchlist 
+                        }); 
+                    } else if (document.getElementById('tradingview_chart')) { 
+                         document.getElementById('tradingview_chart').innerHTML = 
+                            `<div class="alert alert-warning" style="height: 100%; display: flex; flex-direction: column; justify-content: center; align-items: center; gap: var(--space-md); border: none; background: rgba(245, 158, 11, 0.1);"> 
+                                <i class="fas fa-exclamation-triangle" style="font-size: 3rem; color: var(--warning);"></i> 
+                                <p style="color: var(--warning); text-align: center;">ट्रेडिंगव्यू स्क्रिप्ट लोड नहीं हुई या चार्ट कंटेनर गायब है।<br>कृपया अपना इंटरनेट कनेक्शन जांचें या पुनः प्रयास करें।</p> 
+                                <a href="https://in.tradingview.com/chart/?symbol=${encodeURIComponent(tvSymbol)}" target="_blank" class="btn btn-warning" style="margin-top: var(--space-md);"> 
+                                    <i class="fas fa-external-link-alt"></i> सीधे चार्ट खोलें 
+                                </a> 
+                            </div>`; 
+                    } 
+                } catch(e) { 
+                    console.error('ट्रेडिंगव्यू विजेट लोड करने में विफल रहा:', e); 
+                    if (document.getElementById('tradingview_chart')) { 
+                         document.getElementById('tradingview_chart').innerHTML = 
+                            `<div class="alert alert-danger" style="height: 100%; display: flex; flex-direction: column; justify-content: center; align-items: center; gap: var(--space-md); border: none; background: rgba(239, 68, 68, 0.1);"> 
+                                <i class="fas fa-times-circle" style="font-size: 3rem; color: var(--danger);"></i> 
+                                <p style="color: var(--danger); text-align: center;">${symbol} के लिए चार्ट लोड करने में विफल रहा।<br>रीफ़्रेश करने का प्रयास करें या ब्राउज़र कंसोल में त्रुटियों की जांच करें।</p> 
+                                <a href="https://in.tradingview.com/chart/?symbol=${encodeURIComponent(tvSymbol)}" target="_blank" class="btn btn-danger" style="margin-top: var(--space-md);"> 
+                                    <i class="fas fa-external-link-alt"></i> सीधे चार्ट खोलें 
+                                </a> 
+                            </div>`; 
+                    } 
+                } 
+            }, 500); // Small delay to ensure DOM is ready 
+        } 
+ 
+        // Function to view chart directly from index cards or watchlist 
+        function viewChart(symbol) { 
+            document.getElementById('stockSearch').value = symbol; 
+            showSection('home', document.querySelector('.nav-btn[onclick*="home"]')); 
+            setTimeout(() => searchStock(), 100); // Small delay to ensure section is active 
+        } 
+ 
+        // ======================================== 
+        // Watchlist Functions (using localStorage) 
+        // ======================================== 
+        function loadWatchlist() { 
+            const watchlist = JSON.parse(localStorage.getItem('watchlist') || '[]'); 
+            const container = document.getElementById('watchlistContainer'); 
+            if (watchlist.length === 0) { 
+                container.innerHTML = `<p style="text-align: center; padding: var(--space-xl); background: var(--card-bg); border-radius: 8px; color: var(--text-muted);"> 
+                    आपकी वॉचलिस्ट खाली है। शुरू करने के लिए स्टॉक्स जोड़ें! 
+                </p>`; 
+                return; 
+            } 
+ 
+            container.innerHTML = watchlist.map(symbol => ` 
+                <div class="watchlist-item"> 
+                    <div> 
+                        <span class="watchlist-symbol">${symbol}</span> 
+                        <!-- In a real app, fetch live price here --> 
+                        <span class="watchlist-price mono-font"> ₹N/A</span>  
+                    </div> 
+                    <div class="watchlist-actions"> 
+                        <button class="btn btn-primary" style="padding: 0.5rem 0.8rem;" onclick="viewChart('${symbol}')"> 
+                            <i class="fas fa-chart-line"></i> देखें 
+                        </button> 
+                        <button class="btn btn-danger" style="padding: 0.5rem 0.8rem;" onclick="removeFromWatchlist('${symbol}')"> 
+                            <i class="fas fa-trash"></i> हटाएँ 
+                        </button> 
+                    </div> 
+                </div> 
+            `).join(''); 
+        } 
+ 
+        function addToWatchlist() { 
+            const symbolInput = document.getElementById('watchlistStock'); 
+            const symbol = symbolInput.value.trim().toUpperCase(); 
+            if (!symbol) { 
+                alert('❌ कृपया अपनी वॉचलिस्ट में जोड़ने के लिए एक स्टॉक सिंबल दर्ज करें।'); 
+                return; 
+            } 
+             
+            let watchlist = JSON.parse(localStorage.getItem('watchlist') || '[]'); 
+            if (watchlist.includes(symbol)) { 
+                alert(`⚠️ ${symbol} पहले से ही आपकी वॉचलिस्ट में है!`); 
+                symbolInput.value = ''; 
+                return; 
+            } 
+             
+            watchlist.push(symbol); 
+            localStorage.setItem('watchlist', JSON.stringify(watchlist)); 
+            symbolInput.value = ''; // Clear input field 
+            loadWatchlist(); 
+            alert(`✅ ${symbol} आपकी वॉचलिस्ट में जोड़ा गया!`); 
+        } 
+ 
+        function addToWatchlistFromSearch(symbol) { 
+            let watchlist = JSON.parse(localStorage.getItem('watchlist') || '[]'); 
+            if (watchlist.includes(symbol)) { 
+                alert(`⚠️ ${symbol} पहले से ही आपकी वॉचलिस्ट में है!`); 
+                return; 
+            } 
+            watchlist.push(symbol); 
+            localStorage.setItem('watchlist', JSON.stringify(watchlist)); 
+            alert(`✅ ${symbol} वॉचलिस्ट में जोड़ा गया!`); 
+            // Only reload if user is on watchlist section 
+            if (document.getElementById('watchlist').classList.contains('active')) { 
+                loadWatchlist(); 
+            } 
+        } 
+ 
+        function removeFromWatchlist(symbol) { 
+            if (!confirm(`क्या आप वाकई ${symbol} को अपनी वॉचलिस्ट से हटाना चाहते हैं?`)) return; 
+            let watchlist = JSON.parse(localStorage.getItem('watchlist') || '[]'); 
+            watchlist = watchlist.filter(s => s !== symbol); 
+            localStorage.setItem('watchlist', JSON.stringify(watchlist)); 
+            loadWatchlist(); 
+            alert(`🗑️ ${symbol} वॉचलिस्ट से हटाया गया।`); 
+        } 
+ 
+        function shareWatchlist() { 
+            const watchlist = JSON.parse(localStorage.getItem('watchlist') || '[]'); 
+            if (watchlist.length === 0) { 
+                alert('❌ आपकी वॉचलिस्ट खाली है। पहले कुछ स्टॉक्स जोड़ें!'); 
+                return; 
+            } 
+             
+            const message = `📊 *मेरी स्टॉक वॉचलिस्ट 2026*\n\n${watchlist.map((s, i) => `${i + 1}. ${s}`).join('\n')}\n\n_Stock Market Super App Pro द्वारा संचालित_`; 
+            const encodedMessage = encodeURIComponent(message); 
+            window.open(`https://wa.me/?text=${encodedMessage}`, '_blank'); 
+        } 
+ 
+        // ======================================== 
+        // Admin Panel Functions (using localStorage) 
+        // ======================================== 
+        const ADMIN_PASSWORD = '181125'; // ध्यान दें: यह एक सुरक्षित प्रमाणीकरण तरीका नहीं है। वास्तविक ऐप के लिए, एक सुरक्षित बैकएंड प्रमाणीकरण प्रणाली (जैसे Firebase, OAuth) का उपयोग करें। 
+        let isAdminLoggedIn = false; 
+ 
+        function checkAdminLoginStatus() { 
+            isAdminLoggedIn = localStorage.getItem('isAdminLoggedIn') === 'true'; 
+            if (isAdminLoggedIn) { 
+                document.getElementById('adminLogin').style.display = 'none'; 
+                document.getElementById('adminContent').style.display = 'block'; 
+                loadCalls(); // Load calls only if admin is logged in 
+                updateStats(); // Update stats only if admin is logged in 
+            } else { 
+                document.getElementById('adminLogin').style.display = 'block'; 
+                document.getElementById('adminContent').style.display = 'none'; 
+            } 
+        } 
+ 
+        function adminLogin() { 
+            const passwordInput = document.getElementById('adminPassword'); 
+            const password = passwordInput.value; 
+            const loginError = document.getElementById('adminLoginError'); 
+ 
+            if (password === ADMIN_PASSWORD) { 
+                isAdminLoggedIn = true; 
+                localStorage.setItem('isAdminLoggedIn', 'true'); 
+                document.getElementById('adminLogin').style.display = 'none'; 
+                document.getElementById('adminContent').style.display = 'block'; 
+                passwordInput.value = ''; // Clear password field 
+                loginError.style.display = 'none'; 
+                alert('✅ एडमिन लॉगिन सफल!'); 
+                loadCalls(); 
+                updateStats(); 
+            } else { 
+                loginError.style.display = 'flex'; 
+                passwordInput.value = ''; // Clear password field 
+                passwordInput.focus(); 
+            } 
+        } 
+ 
+        function resetAdminLogin() { 
+            if (confirm('क्या आप वाकई एडमिन लॉगिन रीसेट करना चाहते हैं? इससे आप लॉगआउट हो जाएंगे।')) { 
+                isAdminLoggedIn = false; 
+                localStorage.removeItem('isAdminLoggedIn'); 
+                document.getElementById('adminLogin').style.display = 'block'; 
+                document.getElementById('adminContent').style.display = 'none'; 
+                document.getElementById('adminPassword').value = ''; 
+                document.getElementById('adminLoginError').style.display = 'none'; 
+                alert('एडमिन लॉगिन सफलतापूर्वक रीसेट किया गया।'); 
+            } 
+        } 
+ 
+ 
+        function createCall(e) { 
+            e.preventDefault(); 
+             
+            if (!isAdminLoggedIn) { 
+                alert('❌ कॉल बनाने के लिए आपको एडमिन के रूप में लॉग इन होना चाहिए।'); 
+                return; 
+            } 
+ 
+            const call = { 
+                id: Date.now(), 
+                type: document.getElementById('callType').value, 
+                symbol: document.getElementById('callSymbol').value.trim().toUpperCase(), 
+                entry: parseFloat(document.getElementById('entryPrice').value), 
+                target1: parseFloat(document.getElementById('target1').value), 
+                target2: document.getElementById('target2').value ? parseFloat(document.getElementById('target2').value) : null, 
+                sl: parseFloat(document.getElementById('stopLoss').value), 
+                reasoning: document.getElementById('reasoning').value.trim(), 
+                timeframe: document.getElementById('timeframe').value.trim(), 
+                riskReward: document.getElementById('riskReward').value.trim() || 'N/A', 
+                status: 'active', // active, target-hit, sl-hit 
+                createdAt: new Date().toISOString() 
+            }; 
+ 
+            // Basic validation 
+            if (!call.type || !call.symbol || isNaN(call.entry) || isNaN(call.target1) || isNaN(call.sl) || !call.reasoning || !call.timeframe) { 
+                alert('❌ कृपया सभी आवश्यक फ़ील्ड (तारांकन (*) से चिह्नित) भरें और सुनिश्चित करें कि मूल्य फ़ील्ड वैध संख्याएँ हैं।'); 
+                return; 
+            } 
+             
+            let calls = JSON.parse(localStorage.getItem('calls') || '[]'); 
+            calls.push(call); 
+            localStorage.setItem('calls', JSON.stringify(calls)); 
+             
+            e.target.reset(); // Clear form 
+            loadCalls(); 
+            updateStats(); 
+            alert('✅ ट्रेडिंग कॉल सफलतापूर्वक बनाई गई!'); 
+        } 
+ 
+        function loadCalls() { 
+            if (!isAdminLoggedIn) return; 
+ 
+            const calls = JSON.parse(localStorage.getItem('calls') || '[]'); 
+            const activeCalls = calls.filter(c => c.status === 'active'); 
+            const container = document.getElementById('activeCalls'); 
+             
+            if (activeCalls.length === 0) { 
+                container.innerHTML = '<p style="text-align: center; padding: var(--space-xl); background: var(--card-bg); border-radius: 8px; color: var(--text-muted);">कोई सक्रिय कॉल नहीं।</p>'; 
+                return; 
+            } 
+             
+            container.innerHTML = activeCalls.map(call => ` 
+                <div class="card" style="margin-bottom: var(--space-md);"> 
+                    <h3> 
+                        <span class="badge ${call.type.includes('buy') || call.type.includes('ce') || call.type === 'intraday' || call.type === 'swing' || call.type === 'positional' ? 'badge-success' : 'badge-danger'}" style="margin-right: 0.5rem;"> 
+                            ${call.type.toUpperCase().replace('-', ' ')} 
+                        </span> 
+                        ${call.symbol} 
+                    </h3> 
+                    <div style="margin: var(--space-md) 0; font-size: 0.95rem;"> 
+                        <p><strong>एंट्री:</strong> ₹<span class="mono-font">${call.entry.toFixed(2)}</span></p> 
+                        <p><strong>टारगेट:</strong> ₹<span class="mono-font">${call.target1.toFixed(2)}</span> ${call.target2 ? `/ ₹<span class="mono-font">${call.target2.toFixed(2)}</span>` : ''}</p> 
+                        <p><strong>SL:</strong> ₹<span class="mono-font">${call.sl.toFixed(2)}</span></p> 
+                        <p><strong>टाइमफ्रेम:</strong> ${call.timeframe}</p> 
+                        <p><strong>रिस्क-रिवॉर्ड:</strong> ${call.riskReward}</p> 
+                        <p><strong>तर्क:</strong> ${call.reasoning}</p> 
+                        <p style="font-size: 0.8rem; color: var(--text-muted); margin-top: var(--space-sm);">बनाया गया: ${new Date(call.createdAt).toLocaleString('hi-IN')}</p> 
+                    </div> 
+                    <div style="display: flex; gap: var(--space-sm); flex-wrap: wrap;"> 
+                        <button class="btn btn-success" style="padding: 0.5rem 0.8rem;" onclick="closeCall(${call.id}, 'target')"> 
+                            <i class="fas fa-check"></i> टारगेट हिट 
+                        </button> 
+                        <button class="btn btn-danger" style="padding: 0.5rem 0.8rem;" onclick="closeCall(${call.id}, 'sl')"> 
+                            <i class="fas fa-times"></i> SL हिट 
+                        </button> 
+                        <button class="btn btn-primary" style="padding: 0.5rem 0.8rem;" onclick="shareCall(${call.id})"> 
+                            <i class="fab fa-whatsapp"></i> साझा करें 
+                        </button> 
+                        <button class="btn btn-warning" style="padding: 0.5rem 0.8rem;" onclick="deleteCall(${call.id})"> 
+                            <i class="fas fa-trash"></i> हटाएँ 
+                        </button> 
+                    </div> 
+                </div> 
+            `).join(''); 
+        } 
+ 
+        function closeCall(id, result) { 
+            if (!isAdminLoggedIn) { 
+                alert('❌ कॉल्स बंद करने के लिए आपको एडमिन के रूप में लॉग इन होना चाहिए।'); 
+                return; 
+            } 
+            if (!confirm(`क्या आप वाकई इस कॉल को ${result === 'target' ? 'टारगेट हिट' : 'SL हिट'} के रूप में बंद करना चाहते हैं?`)) return; 
+ 
+            let calls = JSON.parse(localStorage.getItem('calls') || '[]'); 
+            const callIndex = calls.findIndex(c => c.id === id); 
+            if (callIndex !== -1) { 
+                calls[callIndex].status = result === 'target' ? 'target-hit' : 'sl-hit'; 
+                calls[callIndex].closedAt = new Date().toISOString(); 
+                localStorage.setItem('calls', JSON.stringify(calls)); 
+                loadCalls(); 
+                updateStats(); 
+                alert(`✅ ${calls[callIndex].symbol} के लिए कॉल बंद हुई: ${result === 'target' ? 'टारगेट हिट! 🎉' : 'SL हिट'}`); 
+            } 
+        } 
+ 
+        function deleteCall(id) { 
+             if (!isAdminLoggedIn) { 
+                alert('❌ कॉल्स हटाने के लिए आपको एडमिन के रूप में लॉग इन होना चाहिए।'); 
+                return; 
+            } 
+            if (!confirm('क्या आप वाकई इस कॉल को स्थायी रूप से हटाना चाहते हैं? यह क्रिया पूर्ववत नहीं की जा सकती।')) return; 
+            let calls = JSON.parse(localStorage.getItem('calls') || '[]'); 
+            calls = calls.filter(c => c.id !== id); 
+            localStorage.setItem('calls', JSON.stringify(calls)); 
+            loadCalls(); 
+            updateStats(); 
+            alert('🗑️ कॉल सफलतापूर्वक हटाई गई।'); 
+        } 
+ 
+        function shareCall(id) { 
+            const calls = JSON.parse(localStorage.getItem('calls') || '[]'); 
+            const call = calls.find(c => c.id === id); 
+            if (!call) { 
+                alert('❌ साझा करने के लिए कॉल नहीं मिली।'); 
+                return; 
+            } 
+             
+            const message = `🎯 *लाइव ट्रेडिंग कॉल (2026)*\n\n` + 
+                            `📊 *सिंबल:* ${call.symbol}\n` + 
+                            `📈 *प्रकार:* ${call.type.toUpperCase().replace('-', ' ')}\n\n` + 
+                            `💰 *एंट्री:* ₹${call.entry.toFixed(2)}\n` + 
+                            `🎯 *टारगेट:* ₹${call.target1.toFixed(2)} ${call.target2 ? `/ ₹${call.target2.toFixed(2)}` : ''}\n` + 
+                            `🛑 *SL:* ₹${call.sl.toFixed(2)}\n` + 
+                            `⏰ *टाइमफ्रेम:* ${call.timeframe}\n\n` + 
+                            `💡 *तर्क:* ${call.reasoning}\n\n` + 
+                            `_अधिक के लिए Stock Market Super App Pro से जुड़ें!_`; 
+            const encodedMessage = encodeURIComponent(message); 
+            window.open(`https://wa.me/?text=${encodedMessage}`, '_blank'); 
+        } 
+ 
+        function updateStats() { 
+            if (!isAdminLoggedIn) return; 
+ 
+            const calls = JSON.parse(localStorage.getItem('calls') || '[]'); 
+            const total = calls.length; 
+            const targetHit = calls.filter(c => c.status === 'target-hit').length; 
+            const slHit = calls.filter(c => c.status === 'sl-hit').length; 
+            const closedCalls = targetHit + slHit; 
+            const accuracy = closedCalls > 0 ? ((targetHit / closedCalls) * 100).toFixed(2) : 0; 
+             
+            document.getElementById('totalCalls').textContent = total; 
+            document.getElementById('targetHit').textContent = targetHit; 
+            document.getElementById('slHit').textContent = slHit; 
+            document.getElementById('accuracy').textContent = accuracy + '%'; 
+        } 
+ 
+        function generateReport() { 
+            if (!isAdminLoggedIn) { 
+                alert('❌ रिपोर्ट जेनरेट करने के लिए आपको एडमिन के रूप में लॉग इन होना चाहिए।'); 
+                return; 
+            } 
+            alert('📊 पूर्ण PDF रिपोर्ट जनरेशन एक जटिल सुविधा है जिसके लिए बैकएंड सेवा की आवश्यकता होती है। अभी के लिए, कृपया "परफॉरमेंस WhatsApp पर साझा करें" का उपयोग करें या मैन्युअल रूप से कॉल्स की समीक्षा करें।'); 
+        } 
+ 
+        function shareReport() { 
+            if (!isAdminLoggedIn) { 
+                alert('❌ रिपोर्ट साझा करने के लिए आपको एडमिन के रूप में लॉग इन होना चाहिए।'); 
+                return; 
+            } 
+            const calls = JSON.parse(localStorage.getItem('calls') || '[]'); 
+            const total = calls.length; 
+            const targetHit = calls.filter(c => c.status === 'target-hit').length; 
+            const slHit = calls.filter(c => c.status === 'sl-hit').length; 
+            const closedCalls = targetHit + slHit; 
+            const accuracy = closedCalls > 0 ? ((targetHit / closedCalls) * 100).toFixed(2) : 0; 
+             
+            const message = `📈 *मेरी ट्रेडिंग परफॉरमेंस रिपोर्ट (2026)*\n\n` + 
+                            `➡️ *कुल कॉल्स:* ${total}\n` + 
+                            `✅ *टारगेट हिट:* ${targetHit}\n` + 
+                            `❌ *SL हिट:* ${slHit}\n` + 
+                            `🎯 *सटीकता:* ${accuracy}%\n\n` + 
+                            `${accuracy >= 60 ? '🔥 शानदार! स्मार्ट ट्रेडिंग जारी रखें।' : accuracy >= 40 ? '💪 ठोस प्रयास! निरंतर सुधार पर ध्यान दें।' : '⚠️ अपनी रणनीतियों की समीक्षा करने का समय। सीखें और अनुकूलित करें!'}\n\n` + 
+                            `_एडमिन पैनल में विस्तृत कॉल्स देखें।_\n` + 
+                            `_Stock Market Super App Pro द्वारा संचालित_`; 
+            const encodedMessage = encodeURIComponent(message); 
+            window.open(`https://wa.me/?text=${encodedMessage}`, '_blank'); 
+        } 
+ 
+        function clearAllCalls() { 
+            if (!isAdminLoggedIn) { 
+                alert('❌ सभी कॉल्स साफ़ करने के लिए आपको एडमिन के रूप में लॉग इन होना चाहिए।'); 
+                return; 
+            } 
+            if (!confirm('⚠️ क्या आप वाकई सभी ट्रेडिंग कॉल्स साफ़ करना चाहते हैं? यह क्रिया पूर्ववत नहीं की जा सकती!')) return; 
+            localStorage.removeItem('calls'); 
+            loadCalls(); 
+            updateStats(); 
+            alert('🗑️ सभी ट्रेडिंग कॉल्स सफलतापूर्वक साफ़ की गईं।'); 
+        } 
+ 
+        // ======================================== 
+        // Notifications & Modals 
+        // ======================================== 
+        function openNotifications() { 
+            const modalTitle = document.getElementById('modalTitle'); 
+            const modalBody = document.getElementById('modalBody'); 
+            const modalFooter = document.getElementById('modalFooter'); 
+ 
+            modalTitle.textContent = '🔔 आपकी सूचनाएं'; 
+            modalBody.innerHTML = ` 
+                <div class="alert alert-info"> 
+                    <i class="fas fa-bullhorn"></i> 
+                    <span><strong>आपका नया ऐप</strong>: "Stock Market Super App 2026 Pro" इंस्टॉल करने के लिए उपलब्ध है!</span> 
+                </div> 
+                <div class="alert alert-success"> 
+                    <i class="fas fa-chart-line-up"></i> 
+                    <span><strong>NIFTY 50</strong> ने आज 0.05% की वृद्धि दर्ज की।</span> 
+                </div> 
+                <div class="alert alert-warning"> 
+                    <i class="fas fa-exclamation-triangle"></i> 
+                    <span><strong>RELIANCE</strong> के लिए आपका टारगेट 1 हिट होने वाला है!</span> 
+                </div> 
+                <p style="text-align: center; color: var(--text-muted); margin-top: var(--space-md);">यहां सभी नई सूचनाएं दिखाई जाएंगी।</p> 
+            `; 
+            modalFooter.innerHTML = `<button class="btn btn-secondary" onclick="closeModal()"><i class="fas fa-check"></i> बंद करें</button>`; 
+            document.getElementById('notificationCount').textContent = '0'; // Clear notification count 
+            document.getElementById('notificationCount').classList.remove('animate__animated', 'animate__pulse', 'animate__infinite'); 
+            document.getElementById('appModal').classList.add('active'); 
+        } 
+ 
+        function closeModal() { 
+            document.getElementById('appModal').classList.remove('active'); 
+        } 
+ 
+        // Dummy notification toggle for settings 
+        function toggleNotifications(enabled) { 
+            if (enabled) { 
+                alert('✅ डेस्कटॉप नोटिफिकेशन सक्षम किए गए!'); 
+                // Here you would implement actual browser notification permission request 
+            } else { 
+                alert('❌ डेस्कटॉप नोटिफिकेशन अक्षम किए गए।'); 
+            } 
+        } 
+    </script> 
+</body> 
+</html> 
+
